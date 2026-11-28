@@ -252,7 +252,7 @@ function lineupHTML(wk){
 }
 function libMapHTML(){
  const all=WEEKS.flatMap(wk=>(wk.wines||[]).filter(w=>w.geo&&(typeFilter==="all"||w.type===typeFilter)).map(w=>({wk,w})));
- const order=["france","italy","iberia","canarias","california"];
+ const order=["france","italy","iberia","canarias","california","argentina"];
  const frames=order.filter(f=>all.some(x=>x.w.geo.frame===f));
  if(!frames.length)return `<p class="note">No wines of this colour yet.</p>`;
  return `<div class="libmap">${frames.map(f=>{const xs=all.filter(x=>x.w.geo.frame===f);
