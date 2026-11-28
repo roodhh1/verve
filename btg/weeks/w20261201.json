@@ -3,64 +3,466 @@
  "label": "Week of Dec 1",
  "short": "Dec 1",
  "wines": [
-  {"id":"zarate","short":"Albariño","type":"white","price":13,"wine":"#E9E6A4",
-   "geo":{"frame":"iberia","lat":42.51,"lon":-8.75,"place":"Ribadumia","region":"Val do Salnés"},
-   "name":"Zárate Albariño","sub":"Rías Baixas DO · Val do Salnés, Galicia, Spain",
-   "facts":[["Grape","100% Albariño"],["Producer","Eulogio Pomares, Bodegas Zárate"],["Soil","Organic matter over granite"],["ABV","13% · vintage not on the label photos"]],
-   "flag":"<b>A benchmark estate.</b> Zárate dates to 1707 and made its first commercial vintage in 1950. Ernesto Zárate started Cambados' Albariño Festival in 1953. His grandson Eulogio Pomares has made the wines since 2000 and wrote his PhD on Albariño's aromas. The importer calls this perhaps the finest baseline Albariño made.",
-   "factors":[["Climate","Cool, wet maritime. Val do Salnés is the coolest and most Atlantic of the Rías Baixas subzones, which keeps acidity high and gives a salty edge."],["Soil","Organic-rich topsoil over granite: free-draining, which matters in such a wet climate."],["Grape","Albariño: thick skins that resist the damp, high acid, peach and citrus fruit, a saline finish."],["Winemaking","Fruit from across the estate's ~10 ha. About 6 months on fine lees; 10–25% goes through malolactic, depending on the year, to soften the acidity and add texture."],["Producer","Practising biodynamic farming. Pomares also revives Galicia's nearly lost red grapes, such as Caíño and Espadeiro."]],
-   "sat":{"app":"Pale lemon","nose":{"int":4,"dev":"Youthful","prim":["lemon","lime","green apple","white peach","white flowers","sea spray"],"sec":["light cream (lees, partial MLF)"],"ter":[]},
-    "pal":{"sweet":"Dry","acid":5,"alc":2,"body":3,"fi":4,"fin":4,"chars":["citrus","peach","saline","mineral"]}},
-   "concl":"<b>Very good.</b> High acidity balanced by ripe fruit and a touch of lees texture; saline, precise length.",
-   "ready":"Drink now. Can hold 3–5 years.",
-   "pair":["Oysters, mussels, clams","Pulpo a la gallega","Grilled white fish"],
-   "say":"Benchmark Albariño from the family that founded the Albariño Festival: salty, citrusy and precise, from Galicia's coolest coast."},
-  {"id":"chacrachard","short":"Chardonnay","type":"white","price":21,"wine":"#E6CF86",
-   "geo":{"frame":"argentina","lat":-39.07,"lon":-67.30,"place":"Mainqué","region":"Río Negro, Patagonia"},
-   "name":"Chacra Chardonnay 2021","sub":"Río Negro · Patagonia, Argentina",
-   "facts":[["Grape","100% Chardonnay"],["Makers","Jean-Marc Roulot & Piero Incisa della Rocchetta"],["Farming","Certified organic & biodynamic"],["ABV","13%"]],
-   "flag":"<b>Meursault meets Patagonia.</b> Jean-Marc Roulot (Domaine Roulot, Meursault) and Piero Incisa della Rocchetta (grandson of Sassicaia's founder) make it together. The front label says \"Chacra Chardonnay\". Chacra makes two Chardonnays, the Mainqué and the flagship Chacra; Mainqué on the back label is the winery's village. If this is the flagship, expect more texture.",
-   "factors":[["Climate","Continental desert: dry, sunny days, cold nights and strong winds in the Río Negro valley. A marginal, cool site for its latitude, so acidity holds."],["Vineyards","Chardonnay was grafted onto old Merlot vines in 2016, giving an instant vineyard of 40-year-old vines on a calcareous plot. First Chardonnay vintage: 2017."],["Grape","Chardonnay: neutral and site-expressive. Here, citrus and orchard fruit with a firm, mineral line."],["Winemaking","Made with Roulot, known in Meursault for precise, tightly wound Chardonnay. The flagship shows more texture, with citrus, vanilla and butter notes."],["Producer","Bodega Chacra was founded in 2004 around an abandoned Pinot Noir vineyard planted in 1932. It's widely seen as South America's top Pinot Noir producer."]],
-   "sat":{"app":"Lemon","nose":{"int":4,"dev":"Developing (five years in bottle)","prim":["lemon","white peach","green apple","white flowers"],"sec":["vanilla","butter / cream","light toast"],"ter":["first hints of hazelnut"]},
-    "pal":{"sweet":"Dry","acid":4,"alc":2,"body":3,"fi":4,"fin":4,"chars":["citrus","peach","hazelnut","mineral"]}},
-   "concl":"<b>Very good, possibly outstanding.</b> Taut acidity and mineral drive balance ripe fruit and texture; precise, long, and developing nicely after five years.",
-   "ready":"Drink now. Can hold several more years.",
-   "pair":["Roast chicken","Scallops, halibut","Comté, aged Gouda"],
-   "say":"Patagonian Chardonnay made with Jean-Marc Roulot of Meursault: Burgundian precision from the edge of the world."},
-  {"id":"nacha","short":"Nacha Rosé","type":"rose","price":15,"wine":"#F2B8B0",
-   "geo":{"frame":"argentina","lat":-39.07,"lon":-67.30,"place":"Mainqué","region":"Río Negro, Patagonia"},
-   "name":"Chacra Nacha Pinot Noir Rosé 2024","sub":"Río Negro · Patagonia, Argentina",
-   "facts":[["Grape","100% Pinot Noir"],["Producer","Bodega Chacra, Mainqué"],["Farming","Organic, hand-harvested"],["ABV","12%"]],
-   "flag":"<b>Same estate as the Chardonnay.</b> Taste the two side by side: one winery, one village, a white and a rosé. Chacra's reputation was built on Pinot Noir, so this rosé comes from its core grape.",
-   "factors":[["Climate","Dry, windy Patagonian desert with big day-night temperature swings. Grapes keep bright acidity and ripen slowly."],["Harvest","Picked early (in 2022 it was the first week of February, late summer in the Southern Hemisphere) to keep alcohol low and freshness high: 12% this year."],["Grape","Pinot Noir: thin skins, so a short contact gives a pale colour; red berry and floral aromas with high acid."],["Winemaking","Made for freshness, with lees ageing for added texture and complexity."],["Producer","Chacra farms old Pinot Noir vineyards planted in 1932, 1955 and 1967, all organic and biodynamic."]],
-   "sat":{"app":"Pale salmon","nose":{"int":3,"dev":"Youthful","prim":["wild strawberry","redcurrant","watermelon","white peach","rose petal","white pepper"],"sec":["subtle cream (lees)"],"ter":[]},
-    "pal":{"sweet":"Dry","acid":5,"tan":1,"alc":2,"body":2,"fi":3,"fin":3,"chars":["red berries","citrus","floral","saline"]}},
-   "concl":"<b>Very good.</b> Bright acidity and delicate red fruit in balance; lees texture and a saline finish add interest.",
-   "ready":"Drink now. Not intended for ageing.",
-   "pair":["Grilled salmon","Goat cheese, Mediterranean salads","Ceviche, sushi"],
-   "say":"Pinot Noir rosé from South America's best Pinot producer: pale, crisp, wild strawberry and white pepper."},
-  {"id":"nerodisei","short":"Etna Rosso","type":"red","price":17,"wine":"#8B2B3A",
-   "geo":{"frame":"italy","lat":37.87,"lon":15.02,"place":"Passopisciaro","region":"Etna, north slope"},
-   "name":"Palmento Costanzo Nero di Sei 2021","sub":"Etna DOC Rosso · Sicily, Italy",
-   "facts":[["Grapes","80% Nerello Mascalese, 20% Nerello Cappuccio"],["Vines","30–100+ years, ungrafted, bush-trained"],["Ageing","24 months in large oak casks + 12 in bottle"],["ABV","13.5% · organic"]],
-   "flag":"<b>\"Sei\" is Etna's number</b> on the scientific map of the world's most active volcanoes. The coordinates on the label point to the estate in Contrada Santo Spirito, near Passopisciaro on Etna's north slope. The Costanzo family bought their first vines in 2010 and restored the old <i>palmento</i> (stone winery).",
-   "factors":[["Climate","Mediterranean, but altitude (vineyards high on the volcano) gives cool nights and a long, late season. Harvest is in October, very late for Sicily."],["Soil","Black volcanic sand and ash: free-draining and mineral. Phylloxera struggles in it, so very old ungrafted vines survive."],["Grapes","Nerello Mascalese: pale, high acid, firm tannin, red cherry and floral, often compared to Pinot Noir or Nebbiolo. Nerello Cappuccio adds colour, softness and darker fruit."],["Winemaking","Fermented with native yeasts, then 24 months in large oak casks and another 12 in bottle before release. Big casks add texture without much oak flavour."],["Producer","Organic estate restoring a historic palmento, the traditional stone winery where grapes were trodden and fermented."]],
-   "sat":{"app":"Pale ruby, garnet hints","nose":{"int":4,"dev":"Developing","prim":["red cherry","wild strawberry","rose","violet","Mediterranean herbs"],"sec":["cedar","clove"],"ter":["earth","dried cherry","flint / smoke"]},
-    "pal":{"sweet":"Dry","acid":5,"tan":4,"alc":2,"body":3,"fi":4,"fin":4,"chars":["red cherry","herbs","spice","volcanic"]}},
-   "concl":"<b>Very good.</b> Bright acidity and grainy tannins frame perfumed red fruit; smoky, mineral notes and early development add complexity.",
-   "ready":"Drink now. Can hold 4–6 years.",
-   "pair":["Pasta with ragù, sausage","Grilled lamb","Aged pecorino"],
-   "say":"Etna's answer to Burgundy: century-old ungrafted vines on volcanic sand, with red cherry, roses and smoke."}
+  {
+   "id": "zarate",
+   "short": "Albariño",
+   "type": "white",
+   "price": 13,
+   "wine": "#E9E6A4",
+   "geo": {
+    "frame": "iberia",
+    "lat": 42.51,
+    "lon": -8.75,
+    "place": "Ribadumia",
+    "region": "Val do Salnés"
+   },
+   "name": "Zárate Albariño",
+   "sub": "Rías Baixas DO · Val do Salnés, Galicia, Spain",
+   "facts": [
+    [
+     "Grape",
+     "100% Albariño"
+    ],
+    [
+     "Producer",
+     "Eulogio Pomares, Bodegas Zárate"
+    ],
+    [
+     "Soil",
+     "Organic matter over granite"
+    ],
+    [
+     "ABV",
+     "13% · vintage not on the label photos"
+    ]
+   ],
+   "flag": "<b>A benchmark estate.</b> Zárate dates to 1707 and made its first commercial vintage in 1950. Ernesto Zárate started Cambados' Albariño Festival in 1953. His grandson Eulogio Pomares has made the wines since 2000 and wrote his PhD on Albariño's aromas. The importer calls this perhaps the finest baseline Albariño made.",
+   "factors": [
+    [
+     "Climate",
+     "Cool, wet maritime. Val do Salnés is the coolest and most Atlantic of the Rías Baixas subzones, which keeps acidity high and gives a salty edge."
+    ],
+    [
+     "Soil",
+     "Organic-rich topsoil over granite: free-draining, which matters in such a wet climate."
+    ],
+    [
+     "Grape",
+     "Albariño: thick skins that resist the damp, high acid, peach and citrus fruit, a saline finish."
+    ],
+    [
+     "Winemaking",
+     "Fruit from across the estate's ~10 ha. About 6 months on fine lees; 10–25% goes through malolactic, depending on the year, to soften the acidity and add texture."
+    ],
+    [
+     "Producer",
+     "Practising biodynamic farming. Pomares also revives Galicia's nearly lost red grapes, such as Caíño and Espadeiro."
+    ]
+   ],
+   "sat": {
+    "app": "Pale lemon",
+    "nose": {
+     "int": 4,
+     "dev": "Youthful",
+     "prim": [
+      "lemon",
+      "lime",
+      "green apple",
+      "white peach",
+      "white flowers",
+      "sea spray"
+     ],
+     "sec": [
+      "light cream (lees, partial MLF)"
+     ],
+     "ter": []
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 5,
+     "alc": 2,
+     "body": 3,
+     "fi": 4,
+     "fin": 4,
+     "chars": [
+      "citrus",
+      "peach",
+      "saline",
+      "mineral"
+     ]
+    }
+   },
+   "concl": "<b>Very good.</b> High acidity balanced by ripe fruit and a touch of lees texture; saline, precise length.",
+   "ready": "Drink now. Can hold 3–5 years.",
+   "pair": [
+    "Oysters, mussels, clams",
+    "Pulpo a la gallega",
+    "Grilled white fish"
+   ],
+   "say": "Benchmark Albariño from the family that founded the Albariño Festival: salty, citrusy and precise, from Galicia's coolest coast."
+  },
+  {
+   "id": "chacrachard",
+   "short": "Mainqué Chard",
+   "type": "white",
+   "price": 21,
+   "wine": "#ECDD9A",
+   "geo": {
+    "frame": "argentina",
+    "lat": -39.07,
+    "lon": -67.3,
+    "place": "Mainqué",
+    "region": "Río Negro, Patagonia"
+   },
+   "name": "Chacra Mainqué Chardonnay 2024",
+   "sub": "Río Negro · Patagonia, Argentina",
+   "facts": [
+    [
+     "Grape",
+     "100% Chardonnay"
+    ],
+    [
+     "Makers",
+     "Jean-Marc Roulot & Piero Incisa della Rocchetta"
+    ],
+    [
+     "Farming",
+     "Biodynamic, own-rooted vines"
+    ],
+    [
+     "ABV",
+     "12.5%"
+    ]
+   ],
+   "flag": "<b>Meursault meets Patagonia.</b> Jean-Marc Roulot (Domaine Roulot, Meursault) and Piero Incisa della Rocchetta (grandson of Sassicaia's founder) make it together. Mainqué is Chacra's second Chardonnay, named after its village; the single-vineyard Chacra Chardonnay sits above it. Shop notes call it Chacra's answer to fine Chablis.",
+   "factors": [
+    [
+     "Climate",
+     "Continental desert: dry, sunny days, cold nights and strong winds in the Río Negro valley. A marginal, cool site for its latitude, so acidity holds."
+    ],
+    [
+     "Vineyards",
+     "Three biodynamic parcels of sand, clay and pebbles, some coated in calcareous deposits. Vines are own-rooted (ungrafted), including old Merlot regrafted to Chardonnay in 2016."
+    ],
+    [
+     "Grape",
+     "Chardonnay: neutral and site-expressive. Here, citrus, orchard fruit and a salty, chalky line."
+    ],
+    [
+     "Winemaking",
+     "Picked early to keep acidity. Fermented in neutral barrels with native yeasts, <b>malolactic blocked</b>, so no buttery notes. Aged about 10 months, mostly in old barrels from Roulot's Meursault cellar, with some concrete egg and steel."
+    ],
+    [
+     "Producer",
+     "Bodega Chacra was founded in 2004 around an abandoned Pinot Noir vineyard planted in 1932. It's widely seen as South America's top Pinot Noir producer; Chardonnay began with the 2017 vintage."
+    ]
+   ],
+   "sat": {
+    "app": "Pale lemon",
+    "nose": {
+     "int": 3,
+     "dev": "Youthful",
+     "prim": [
+      "lemon",
+      "green apple",
+      "white peach",
+      "white flowers",
+      "fresh herbs",
+      "wet stone"
+     ],
+     "sec": [
+      "subtle toast, lees texture (old oak)"
+     ],
+     "ter": []
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 5,
+     "alc": 2,
+     "body": 3,
+     "fi": 4,
+     "fin": 4,
+     "chars": [
+      "citrus",
+      "green apple",
+      "saline",
+      "chalky"
+     ]
+    }
+   },
+   "concl": "<b>Very good.</b> High acidity and saline, chalky drive balance ripe citrus and orchard fruit; old oak adds texture, not flavour. Precise and long.",
+   "ready": "Drink now. Can hold 3–5 years.",
+   "pair": [
+    "Oysters, crudo",
+    "Roast chicken, scallops",
+    "Comté, aged goat cheese"
+   ],
+   "say": "Patagonian Chardonnay made with Jean-Marc Roulot of Meursault: Chablis-like tension, no butter, salty finish."
+  },
+  {
+   "id": "nacha",
+   "short": "Nacha Rosé",
+   "type": "rose",
+   "price": 15,
+   "wine": "#F2B8B0",
+   "geo": {
+    "frame": "argentina",
+    "lat": -39.07,
+    "lon": -67.3,
+    "place": "Mainqué",
+    "region": "Río Negro, Patagonia"
+   },
+   "name": "Chacra Nacha Pinot Noir Rosé 2024",
+   "sub": "Río Negro · Patagonia, Argentina",
+   "facts": [
+    [
+     "Grape",
+     "100% Pinot Noir"
+    ],
+    [
+     "Producer",
+     "Bodega Chacra, Mainqué"
+    ],
+    [
+     "Farming",
+     "Organic, hand-harvested"
+    ],
+    [
+     "ABV",
+     "12%"
+    ]
+   ],
+   "flag": "<b>Same estate as the Chardonnay.</b> Taste the two side by side: one winery, one village, a white and a rosé. Chacra's reputation was built on Pinot Noir, so this rosé comes from its core grape.",
+   "factors": [
+    [
+     "Climate",
+     "Dry, windy Patagonian desert with big day-night temperature swings. Grapes keep bright acidity and ripen slowly."
+    ],
+    [
+     "Harvest",
+     "Picked early (in 2022 it was the first week of February, late summer in the Southern Hemisphere) to keep alcohol low and freshness high: 12% this year."
+    ],
+    [
+     "Grape",
+     "Pinot Noir: thin skins, so a short contact gives a pale colour; red berry and floral aromas with high acid."
+    ],
+    [
+     "Winemaking",
+     "Made for freshness, with lees ageing for added texture and complexity."
+    ],
+    [
+     "Producer",
+     "Chacra farms old Pinot Noir vineyards planted in 1932, 1955 and 1967, all organic and biodynamic."
+    ]
+   ],
+   "sat": {
+    "app": "Pale salmon",
+    "nose": {
+     "int": 3,
+     "dev": "Youthful",
+     "prim": [
+      "wild strawberry",
+      "redcurrant",
+      "watermelon",
+      "white peach",
+      "rose petal",
+      "white pepper"
+     ],
+     "sec": [
+      "subtle cream (lees)"
+     ],
+     "ter": []
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 5,
+     "tan": 1,
+     "alc": 2,
+     "body": 2,
+     "fi": 3,
+     "fin": 3,
+     "chars": [
+      "red berries",
+      "citrus",
+      "floral",
+      "saline"
+     ]
+    }
+   },
+   "concl": "<b>Very good.</b> Bright acidity and delicate red fruit in balance; lees texture and a saline finish add interest.",
+   "ready": "Drink now. Not intended for ageing.",
+   "pair": [
+    "Grilled salmon",
+    "Goat cheese, Mediterranean salads",
+    "Ceviche, sushi"
+   ],
+   "say": "Pinot Noir rosé from South America's best Pinot producer: pale, crisp, wild strawberry and white pepper."
+  },
+  {
+   "id": "nerodisei",
+   "short": "Etna Rosso",
+   "type": "red",
+   "price": 17,
+   "wine": "#8B2B3A",
+   "geo": {
+    "frame": "italy",
+    "lat": 37.87,
+    "lon": 15.02,
+    "place": "Passopisciaro",
+    "region": "Etna, north slope"
+   },
+   "name": "Palmento Costanzo Nero di Sei 2021",
+   "sub": "Etna DOC Rosso · Sicily, Italy",
+   "facts": [
+    [
+     "Grapes",
+     "80% Nerello Mascalese, 20% Nerello Cappuccio"
+    ],
+    [
+     "Vines",
+     "30–100+ years, ungrafted, bush-trained"
+    ],
+    [
+     "Ageing",
+     "24 months in large oak casks + 12 in bottle"
+    ],
+    [
+     "ABV",
+     "13.5% · organic"
+    ]
+   ],
+   "flag": "<b>\"Sei\" is Etna's number</b> on the scientific map of the world's most active volcanoes. The coordinates on the label point to the estate in Contrada Santo Spirito, near Passopisciaro on Etna's north slope. The Costanzo family bought their first vines in 2010 and restored the old <i>palmento</i> (stone winery).",
+   "factors": [
+    [
+     "Climate",
+     "Mediterranean, but altitude (vineyards high on the volcano) gives cool nights and a long, late season. Harvest is in October, very late for Sicily."
+    ],
+    [
+     "Soil",
+     "Black volcanic sand and ash: free-draining and mineral. Phylloxera struggles in it, so very old ungrafted vines survive."
+    ],
+    [
+     "Grapes",
+     "Nerello Mascalese: pale, high acid, firm tannin, red cherry and floral, often compared to Pinot Noir or Nebbiolo. Nerello Cappuccio adds colour, softness and darker fruit."
+    ],
+    [
+     "Winemaking",
+     "Fermented with native yeasts, then 24 months in large oak casks and another 12 in bottle before release. Big casks add texture without much oak flavour."
+    ],
+    [
+     "Producer",
+     "Organic estate restoring a historic palmento, the traditional stone winery where grapes were trodden and fermented."
+    ]
+   ],
+   "sat": {
+    "app": "Pale ruby, garnet hints",
+    "nose": {
+     "int": 4,
+     "dev": "Developing",
+     "prim": [
+      "red cherry",
+      "wild strawberry",
+      "rose",
+      "violet",
+      "Mediterranean herbs"
+     ],
+     "sec": [
+      "cedar",
+      "clove"
+     ],
+     "ter": [
+      "earth",
+      "dried cherry",
+      "flint / smoke"
+     ]
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 5,
+     "tan": 4,
+     "alc": 2,
+     "body": 3,
+     "fi": 4,
+     "fin": 4,
+     "chars": [
+      "red cherry",
+      "herbs",
+      "spice",
+      "volcanic"
+     ]
+    }
+   },
+   "concl": "<b>Very good.</b> Bright acidity and grainy tannins frame perfumed red fruit; smoky, mineral notes and early development add complexity.",
+   "ready": "Drink now. Can hold 4–6 years.",
+   "pair": [
+    "Pasta with ragù, sausage",
+    "Grilled lamb",
+    "Aged pecorino"
+   ],
+   "say": "Etna's answer to Burgundy: century-old ungrafted vines on volcanic sand, with red cherry, roses and smoke."
+  }
  ],
- "lineup":{
-  "sub":"A benchmark Galician Albariño, two wines from Patagonia's top estate and a volcanic Etna red.",
-  "rows":[["Zárate Albariño","$13","13%","High","Medium","Steel, lees, partial MLF","7–10°C / 45–50°F","Sancerre, Chablis, Muscadet fans"],
-   ["Chacra Nacha Rosé 2024","$15","12%","High","Medium(−)","Lees","8–10°C / 46–50°F","Provence-rosé drinkers"],
-   ["Chacra Chardonnay 2021","$21","13%","Medium(+)","Medium","Burgundian approach","10–12°C / 50–54°F","White Burgundy lovers"],
-   ["Palmento Costanzo Nero di Sei 2021","$17","13.5%","High","Medium","24 mo. large casks","15–17°C / 59–63°F","Pinot Noir and Nebbiolo fans"]],
-  "blocks":[
-   {"title":"Tasting order for a flight","items":["Albariño → Nacha Rosé → Chacra Chardonnay → Nero di Sei.","The light, delicate rosé goes before the fuller Chardonnay.","Finish on the Etna red, whose tannin would flatten anything after it."]},
-   {"title":"Across the library","items":["Zárate vs Granbazán Ámbar (Nov 9): two Val do Salnés Albariños. Zárate is leaner and saltier; Granbazán has more lees weight.","Nero di Sei vs Castello di Verduno Nebbiolo (Nov 3): two pale, high-acid, grippy reds often compared to Pinot Noir.","Chacra Chardonnay vs Lafon and Pernot (Nov 3, Nov 16): Burgundian hands, Burgundian or Patagonian soil."]}
+ "lineup": {
+  "sub": "A benchmark Galician Albariño, two wines from Patagonia's top estate and a volcanic Etna red.",
+  "rows": [
+   [
+    "Zárate Albariño",
+    "$13",
+    "13%",
+    "High",
+    "Medium",
+    "Steel, lees, partial MLF",
+    "7–10°C / 45–50°F",
+    "Sancerre, Chablis, Muscadet fans"
+   ],
+   [
+    "Chacra Nacha Rosé 2024",
+    "$15",
+    "12%",
+    "High",
+    "Medium(−)",
+    "Lees",
+    "8–10°C / 46–50°F",
+    "Provence-rosé drinkers"
+   ],
+   [
+    "Chacra Mainqué Chardonnay 2024",
+    "$21",
+    "12.5%",
+    "High",
+    "Medium",
+    "Neutral oak, no MLF",
+    "10–12°C / 50–54°F",
+    "Chablis and white Burgundy lovers"
+   ],
+   [
+    "Palmento Costanzo Nero di Sei 2021",
+    "$17",
+    "13.5%",
+    "High",
+    "Medium",
+    "24 mo. large casks",
+    "15–17°C / 59–63°F",
+    "Pinot Noir and Nebbiolo fans"
+   ]
+  ],
+  "blocks": [
+   {
+    "title": "Tasting order for a flight",
+    "items": [
+     "Albariño → Nacha Rosé → Mainqué Chardonnay → Nero di Sei.",
+     "The light, delicate rosé goes before the fuller Chardonnay.",
+     "Finish on the Etna red, whose tannin would flatten anything after it."
+    ]
+   },
+   {
+    "title": "Across the library",
+    "items": [
+     "Zárate vs Granbazán Ámbar (Nov 9): two Val do Salnés Albariños. Zárate is leaner and saltier; Granbazán has more lees weight.",
+     "Nero di Sei vs Castello di Verduno Nebbiolo (Nov 3): two pale, high-acid, grippy reds often compared to Pinot Noir.",
+     "Mainqué vs Pernot and Lafon (Nov 3, Nov 16): Burgundian hands, Burgundian or Patagonian soil. Mainqué blocks malolactic, so it tastes leaner and more Chablis-like."
+    ]
+   }
   ]
  }
 }
