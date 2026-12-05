@@ -1,0 +1,463 @@
+{
+ "weekOf": "2026-12-07",
+ "label": "Week of Dec 7",
+ "short": "Dec 7",
+ "wines": [
+  {
+   "id": "cantzheim",
+   "short": "Saar Riesling",
+   "type": "white",
+   "price": 12,
+   "wine": "#EDEBB0",
+   "geo": {
+    "frame": "germany",
+    "lat": 49.665,
+    "lon": 6.585,
+    "place": "Kanzem",
+    "region": "Saar, Mosel"
+   },
+   "name": "Cantzheim Der Gärtner Saar Riesling 2022",
+   "sub": "Mosel · Saar, Germany",
+   "facts": [
+    [
+     "Grape",
+     "100% Riesling"
+    ],
+    [
+     "Producer",
+     "Anna & Stephan Reimann, Kanzem"
+    ],
+    [
+     "Soil",
+     "Blue and red Devonian slate"
+    ],
+    [
+     "ABV",
+     "≈11% (check the back label)"
+    ]
+   ],
+   "flag": "<b>The first German wine on the list.</b> Anna Reimann took over a small, old Saar estate whose elderly owner had no heirs; her first vintage was 2016. Her two estate Rieslings are a pair: <b>Der Gärtner</b> (\"the gardener\") is the dry one, <b>Die Gärtnerin</b> (\"the gardener\", feminine) the feinherb, off-dry one. Check the label says Der, not Die.",
+   "factors": [
+    [
+     "Climate",
+     "Cool continental, at the northern edge of quality viticulture. The Saar is cooler than the main Mosel, so wines are leaner and more acidic. 2022 was hot and dry, so this vintage is riper and rounder than usual for the Saar."
+    ],
+    [
+     "Site",
+     "Steep slopes above the Saar River. Der Gärtner leans on Kanzemer Sonnenberg and Wawern; steep, sun-facing slopes plus reflected heat from the river make ripening possible this far north."
+    ],
+    [
+     "Soil",
+     "Slate: dark, heat-retaining and free-draining. It's linked to the smoky, stony character of Saar Riesling."
+    ],
+    [
+     "Grape",
+     "Riesling: aromatic, very high acid, no oak needed. Late-ripening, so it needs the best sites."
+    ],
+    [
+     "Winemaking",
+     "Hands-off: no chaptalisation, many wines spontaneously fermented, low alcohol by design. Organic farming."
+    ]
+   ],
+   "sat": {
+    "app": "Pale lemon",
+    "nose": {
+     "int": 4,
+     "dev": "Youthful",
+     "prim": [
+      "lime",
+      "green apple",
+      "white peach",
+      "mango",
+      "white flowers",
+      "ginger",
+      "wet slate"
+     ],
+     "sec": [],
+     "ter": []
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 5,
+     "alc": 1,
+     "body": 2,
+     "fi": 4,
+     "fin": 4,
+     "chars": [
+      "lime",
+      "green apple",
+      "peach",
+      "slate"
+     ]
+    }
+   },
+   "concl": "<b>Very good.</b> Searing acidity is balanced by ripe 2022 fruit and a creamy texture; slate gives a long, stony finish at low alcohol.",
+   "ready": "Drink now. Can hold 5–8 years.",
+   "pair": [
+    "Spicy Thai or Sichuan",
+    "Fried chicken, pork schnitzel",
+    "Trout, smoked fish"
+   ],
+   "say": "Dry Riesling from the steep slate slopes of the Saar: lime, peach and stone, light and electric."
+  },
+  {
+   "id": "boigelot",
+   "short": "Bourgogne Blanc",
+   "type": "white",
+   "price": 20,
+   "wine": "#ECDB94",
+   "geo": {
+    "frame": "france",
+    "lat": 46.975,
+    "lon": 4.765,
+    "place": "Meursault",
+    "region": "Côte de Beaune"
+   },
+   "name": "Eric Boigelot Bourgogne Côte d'Or Les Millerands 2023",
+   "sub": "Bourgogne Côte d'Or AOC · Côte de Beaune, Burgundy, France",
+   "facts": [
+    [
+     "Grape",
+     "100% Chardonnay"
+    ],
+    [
+     "Vineyard",
+     "Les Millerands, Meursault · 30–40-year-old vines"
+    ],
+    [
+     "Ageing",
+     "12 months barrel on fine lees + 6 in tank"
+    ],
+    [
+     "ABV",
+     "Check the back label"
+    ]
+   ],
+   "flag": "<b>Meursault in all but name.</b> Les Millerands is a lieu-dit in Meursault; part of it is rated village level, but this is labelled regional. <i>Bourgogne Côte d'Or</i> (created 2017) is a step above plain Bourgogne: the fruit must come from the Côte d'Or itself. Family domaine in Monthélie since 1918; Charles Boigelot (4th generation) took over from his father Eric in 2022.",
+   "factors": [
+    [
+     "Climate",
+     "Moderate continental: cold winters, warm summers, spring frost and hail risk. 2023 was hot with a very large crop; whites are generous and open, with growers who kept yields in check getting the best balance."
+    ],
+    [
+     "Soil",
+     "Deep clay-limestone at the foot of the slope. Clay gives fuller body; limestone keeps the line fresh."
+    ],
+    [
+     "Grape",
+     "Chardonnay: neutral, so site and winemaking show. In Meursault: rounder, nuttier, richer than Puligny."
+    ],
+    [
+     "Winemaking",
+     "Hand-harvested; native-yeast fermentation in barrel, 12 months on fine lees in barrel, then 6 months in tank to settle and integrate. Lees and malolactic give the creamy, nutty side."
+    ],
+    [
+     "Producer",
+     "About 9 ha across Monthélie, Meursault and Volnay; mostly old vines."
+    ]
+   ],
+   "sat": {
+    "app": "Pale lemon, gold hints",
+    "nose": {
+     "int": 3,
+     "dev": "Youthful",
+     "prim": [
+      "lemon",
+      "poached pear",
+      "white peach",
+      "white flowers"
+     ],
+     "sec": [
+      "hazelnut",
+      "butter / cream (MLF, lees)",
+      "light toast"
+     ],
+     "ter": []
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 4,
+     "alc": 3,
+     "body": 4,
+     "fi": 4,
+     "fin": 4,
+     "chars": [
+      "citrus",
+      "pear",
+      "hazelnut",
+      "cream"
+     ]
+    }
+   },
+   "concl": "<b>Very good.</b> Generous 2023 fruit and creamy lees texture held by medium(+) acidity; nutty finish of good length.",
+   "ready": "Drink now. Can hold 3–5 years.",
+   "pair": [
+    "White fish in beurre blanc",
+    "Roast chicken with herbs",
+    "Comté, Gruyère"
+   ],
+   "say": "A taste of Meursault at a Bourgogne price: creamy, nutty Chardonnay from a single plot inside the village."
+  },
+  {
+   "id": "silice",
+   "short": "Silice Rouge",
+   "type": "red",
+   "price": 11,
+   "wine": "#7E2A4A",
+   "geo": {
+    "frame": "france",
+    "lat": 45.58,
+    "lon": 6.23,
+    "place": "Fréterive",
+    "region": "Savoie"
+   },
+   "name": "Domaine des Ardoisières Silice Rouge 2025",
+   "sub": "IGP Vin des Allobroges · Savoie, France",
+   "facts": [
+    [
+     "Grape",
+     "Mondeuse Noire (check the back label)"
+    ],
+    [
+     "Maker",
+     "Brice Omont"
+    ],
+    [
+     "Farming",
+     "Organic, contracted growers"
+    ],
+    [
+     "ABV",
+     "≈10–10.5% (check the back label)"
+    ]
+   ],
+   "flag": "<b>Alpine, low-alcohol, chillable.</b> Silice is the estate's \"Maison\" line: Brice Omont buys organic Mondeuse from growers around Savoie, partly as a hedge against bad harvests in his own vineyards. Recent vintages are 100% Mondeuse at about 10–10.5%, but one US shop lists the 2025 as Gamay, Mondeuse and Pinot Noir, so check the label.",
+   "factors": [
+    [
+     "Climate",
+     "Cool Alpine continental. Valley-floor heat by day and cold mountain nights give fresh acidity and low sugar, so alcohol stays very low."
+    ],
+    [
+     "Grape",
+     "Mondeuse Noire: Savoie's native red. Deep colour, violet and black-pepper notes, high acid and fine but firm tannin. A distant relative of Syrah."
+    ],
+    [
+     "Winemaking",
+     "The only Ardoisières wine that's destemmed: about a week of maceration, then fermented and aged in steel. Native yeasts, sulfur only at bottling. Made to drink young."
+    ],
+    [
+     "Producer",
+     "Domaine des Ardoisières, named after the slate-roofed huts on its hillside, rebuilt terraced Roman-era vineyards at Cevins from 1998. Omont has run it alone since 2014; biodynamic, horse-worked."
+    ],
+    [
+     "Name",
+     "<i>Silice</i> is French for silica (quartz). The estate names its wines after minerals and soils: Quartz, Argile (clay), Schiste, Améthyste."
+    ]
+   ],
+   "sat": {
+    "app": "Medium purple",
+    "nose": {
+     "int": 3,
+     "dev": "Youthful",
+     "prim": [
+      "blackberry",
+      "sour cherry",
+      "pomegranate",
+      "violet",
+      "black pepper",
+      "green herbs"
+     ],
+     "sec": [],
+     "ter": []
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 5,
+     "tan": 2,
+     "alc": 1,
+     "body": 2,
+     "fi": 3,
+     "fin": 3,
+     "chars": [
+      "black fruit",
+      "red berry",
+      "pepper",
+      "floral"
+     ]
+    }
+   },
+   "concl": "<b>Good.</b> Bright, juicy and peppery with fine tannin; low alcohol and high acidity keep it vivid, though not complex.",
+   "ready": "Drink now. Not intended for ageing.",
+   "pair": [
+    "Charcuterie, saucisson",
+    "Raclette, tartiflette",
+    "Roast pork, tuna"
+   ],
+   "say": "A glou-glou Alpine red: violets, black pepper and crunchy berries at about 10% alcohol. Serve it cool."
+  },
+  {
+   "id": "racines",
+   "short": "Sta. Rita Pinot",
+   "type": "red",
+   "price": 19,
+   "wine": "#9A3040",
+   "geo": {
+    "frame": "california",
+    "lat": 34.63,
+    "lon": -120.33,
+    "place": "Santa Rosa Road",
+    "region": "Sta. Rita Hills"
+   },
+   "name": "Racines Sta. Rita Hills Pinot Noir 2023",
+   "sub": "Sta. Rita Hills AVA · Santa Barbara County, California, USA",
+   "facts": [
+    [
+     "Grape",
+     "100% Pinot Noir"
+    ],
+    [
+     "Founders",
+     "Étienne de Montille, Justin Willett, Rodolphe Péters, Brian Sieve"
+    ],
+    [
+     "Vineyards",
+     "Sanford & Benedict, La Rinconada, La Encantada, Bentrock"
+    ],
+    [
+     "ABV",
+     "≈13% (check the back label)"
+    ]
+   ],
+   "flag": "<b>Burgundy and Champagne in California.</b> Racines (French for \"roots\") is a project of Étienne de Montille (Domaine de Montille, Volnay), Justin Willett (Tyler Winery), Rodolphe Péters (Champagne Pierre Péters) and Brian Sieve, first vintage 2017. Sanford & Benedict, planted 1971, is the region's founding Pinot vineyard.",
+   "factors": [
+    [
+     "Climate",
+     "Cool, Region I. The Santa Ynez Valley runs east-west, so fog and Pacific wind blow straight in. Long, slow ripening with high acidity. 2023 was cool and late across California, which suits this light style."
+    ],
+    [
+     "Soil",
+     "Diatomaceous earth, marine sediments, sand and chert: poor, free-draining soils that keep vigour and yields down."
+    ],
+    [
+     "Grape",
+     "Pinot Noir: thin skins, pale colour, red fruit; very site-sensitive."
+    ],
+    [
+     "Winemaking",
+     "Native yeasts, about a third to half whole clusters, foot-treading and punch-downs over ~3 weeks. About 18 months in 228 L Burgundy barrels, ~15% new. Whole clusters add herbal, spicy lift and a fresher tannin."
+    ],
+    [
+     "Style",
+     "Picked early for freshness rather than ripeness: lighter and more savoury than typical California Pinot."
+    ]
+   ],
+   "sat": {
+    "app": "Pale ruby",
+    "nose": {
+     "int": 4,
+     "dev": "Youthful",
+     "prim": [
+      "red cherry",
+      "raspberry",
+      "cranberry",
+      "rose",
+      "sage",
+      "mint"
+     ],
+     "sec": [
+      "light cedar",
+      "clove"
+     ],
+     "ter": []
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 4,
+     "tan": 2,
+     "alc": 2,
+     "body": 3,
+     "fi": 4,
+     "fin": 4,
+     "chars": [
+      "red cherry",
+      "herbs",
+      "spice",
+      "savoury"
+     ]
+    }
+   },
+   "concl": "<b>Very good.</b> Fresh red fruit, whole-cluster spice and sage, fine tannins and medium(+) acidity; precise and long.",
+   "ready": "Drink now. Can hold 5–8 years.",
+   "pair": [
+    "Duck breast",
+    "Mushroom dishes",
+    "Salmon, roast chicken"
+   ],
+   "say": "California Pinot made by Burgundians: cool coastal fruit, Burgundian hands. Cherry, sage and spice, not jammy."
+  }
+ ],
+ "lineup": {
+  "sub": "A dry Saar Riesling, Meursault-sourced Chardonnay, an Alpine Mondeuse and a Burgundian-made California Pinot.",
+  "rows": [
+   [
+    "Cantzheim Der Gärtner Riesling 2022",
+    "$12",
+    "≈11%",
+    "High",
+    "Medium(−)",
+    "Steel, unoaked",
+    "7–10°C / 45–50°F",
+    "Albariño, Sancerre, Grüner fans"
+   ],
+   [
+    "Boigelot Les Millerands 2023",
+    "$20",
+    "—",
+    "Medium(+)",
+    "Medium(+)",
+    "Barrel, lees, MLF",
+    "10–13°C / 50–55°F",
+    "Meursault and rich-white lovers"
+   ],
+   [
+    "Ardoisières Silice Rouge 2025",
+    "$11",
+    "≈10%",
+    "High",
+    "Medium(−)",
+    "Steel",
+    "12–14°C / 54–57°F (chilled)",
+    "Beaujolais and natural-wine fans"
+   ],
+   [
+    "Racines Sta. Rita Hills Pinot Noir 2023",
+    "$19",
+    "≈13%",
+    "Medium(+)",
+    "Medium",
+    "18 mo. barrique, ~15% new",
+    "15–16°C / 59–61°F",
+    "Red Burgundy drinkers"
+   ]
+  ],
+  "blocks": [
+   {
+    "title": "Tasting order for a flight",
+    "items": [
+     "Riesling → Boigelot → Silice → Racines.",
+     "The lean, low-alcohol Riesling first; the fuller, oaked Chardonnay after it.",
+     "Silice is lighter in body and alcohol than the Pinot, so it goes before it, even though it has more pepper."
+    ]
+   },
+   {
+    "title": "Across the library",
+    "items": [
+     "Boigelot vs Lafon (Nov 16): two Bourgognes from Meursault fruit. Boigelot goes through malo with 12 months on lees; compare it with Chacra's Mainqué (Dec 1), which blocks malo.",
+     "Silice vs Apffel Avant la Tempête (Nov 16): Savoie red and white, both low alcohol and Alpine-fresh.",
+     "Racines vs Ardhuy Ladoix and Guérin (Nov 23, Oct 28): Burgundian Pinot method, California vs Burgundy sites. Compare with Chacra's Nacha (Dec 1) for Pinot as rosé.",
+     "Cantzheim vs Zárate (Dec 1): two high-acid, cool-climate whites, slate vs granite."
+    ]
+   }
+  ]
+ }
+}
