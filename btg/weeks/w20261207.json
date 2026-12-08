@@ -16,8 +16,8 @@
     "place": "Kanzem",
     "region": "Saar, Mosel"
    },
-   "name": "Cantzheim Der Gärtner Saar Riesling 2022",
-   "sub": "Mosel · Saar, Germany",
+   "name": "Cantzheim der Gärtner Saar Riesling 2022",
+   "sub": "Mosel Qualitätswein · Saar, Germany",
    "facts": [
     [
      "Grape",
@@ -33,10 +33,10 @@
     ],
     [
      "ABV",
-     "≈11% (check the back label)"
+     "11% · labelled \"Riesling dry\""
     ]
    ],
-   "flag": "<b>The first German wine on the list.</b> Anna Reimann took over a small, old Saar estate whose elderly owner had no heirs; her first vintage was 2016. Her two estate Rieslings are a pair: <b>Der Gärtner</b> (\"the gardener\") is the dry one, <b>Die Gärtnerin</b> (\"the gardener\", feminine) the feinherb, off-dry one. Check the label says Der, not Die.",
+   "flag": "<b>The first German wine on the list.</b> Anna Reimann took over a small, old Saar estate whose elderly owner had no heirs; her first vintage was 2016. Her two estate Rieslings are a pair: <b>der Gärtner</b> (\"the gardener\") is the dry one, <b>die Gärtnerin</b> (\"the gardener\", feminine) the feinherb, off-dry one. The back label confirms this bottle is the dry one.",
    "factors": [
     [
      "Climate",
@@ -44,7 +44,7 @@
     ],
     [
      "Site",
-     "Steep slopes above the Saar River. Der Gärtner leans on Kanzemer Sonnenberg and Wawern; steep, sun-facing slopes plus reflected heat from the river make ripening possible this far north."
+     "Steep slopes above the Saar River. der Gärtner leans on Kanzemer Sonnenberg and Wawern; steep, sun-facing slopes plus reflected heat from the river make ripening possible this far north."
     ],
     [
      "Soil",
@@ -211,12 +211,12 @@
     "place": "Fréterive",
     "region": "Savoie"
    },
-   "name": "Domaine des Ardoisières Silice Rouge 2025",
-   "sub": "IGP Vin des Allobroges · Savoie, France",
+   "name": "Maison des Ardoisières Silice Rouge 2025",
+   "sub": "Vin de France · Savoie, France",
    "facts": [
     [
      "Grape",
-     "Mondeuse Noire (check the back label)"
+     "Mondeuse Noire (not on the label)"
     ],
     [
      "Maker",
@@ -228,10 +228,10 @@
     ],
     [
      "ABV",
-     "≈10–10.5% (check the back label)"
+     "11.5% · Vin de France"
     ]
    ],
-   "flag": "<b>Alpine, low-alcohol, chillable.</b> Silice is the estate's \"Maison\" line: Brice Omont buys organic Mondeuse from growers around Savoie, partly as a hedge against bad harvests in his own vineyards. Recent vintages are 100% Mondeuse at about 10–10.5%, but one US shop lists the 2025 as Gamay, Mondeuse and Pinot Noir, so check the label.",
+   "flag": "<b>Alpine, low-alcohol, chillable.</b> Silice comes from the <i>Maison</i> (négoce) side of Domaine des Ardoisières: Brice Omont buys organic grapes from growers around Savoie, partly as a hedge against bad harvests in his own vineyards. That's why it's labelled Vin de France rather than with the estate's usual IGP. Recent vintages are 100% Mondeuse; the label doesn't list grapes, and one US shop lists the 2025 as Gamay, Mondeuse and Pinot Noir.",
    "factors": [
     [
      "Climate",
@@ -293,7 +293,7 @@
     "Raclette, tartiflette",
     "Roast pork, tuna"
    ],
-   "say": "A glou-glou Alpine red: violets, black pepper and crunchy berries at about 10% alcohol. Serve it cool."
+   "say": "A glou-glou Alpine red: violets, black pepper and crunchy berries at 11.5% alcohol. Serve it cool."
   },
   {
    "id": "racines",
@@ -308,7 +308,7 @@
     "place": "Santa Rosa Road",
     "region": "Sta. Rita Hills"
    },
-   "name": "Racines Sta. Rita Hills Pinot Noir 2023",
+   "name": "Racines Sta. Rita Hills Cuvée Pinot Noir 2023",
    "sub": "Sta. Rita Hills AVA · Santa Barbara County, California, USA",
    "facts": [
     [
@@ -317,7 +317,7 @@
     ],
     [
      "Founders",
-     "Étienne de Montille, Justin Willett, Rodolphe Péters, Brian Sieve"
+     "Étienne de Montille & Brian Sieve (Burgundy), Rodolphe Péters (Champagne)"
     ],
     [
      "Vineyards",
@@ -325,10 +325,10 @@
     ],
     [
      "ABV",
-     "≈13% (check the back label)"
+     "13% · Lompoc, California"
     ]
    ],
-   "flag": "<b>Burgundy and Champagne in California.</b> Racines (French for \"roots\") is a project of Étienne de Montille (Domaine de Montille, Volnay), Justin Willett (Tyler Winery), Rodolphe Péters (Champagne Pierre Péters) and Brian Sieve, first vintage 2017. Sanford & Benedict, planted 1971, is the region's founding Pinot vineyard.",
+   "flag": "<b>Burgundy and Champagne in California.</b> Per the back label, Étienne de Montille and Brian Sieve of Domaine de Montille (Volnay) and Rodolphe Péters (Champagne Pierre Péters) joined forces to make Pinot Noir and Chardonnay from the cool Sta. Rita Hills. <i>Racines</i> means \"roots\"; first vintage 2017. Sanford & Benedict, planted 1971, is the region's founding Pinot vineyard.",
    "factors": [
     [
      "Climate",
@@ -400,9 +400,9 @@
   "sub": "A dry Saar Riesling, Meursault-sourced Chardonnay, an Alpine Mondeuse and a Burgundian-made California Pinot.",
   "rows": [
    [
-    "Cantzheim Der Gärtner Riesling 2022",
+    "Cantzheim der Gärtner Riesling 2022",
     "$12",
-    "≈11%",
+    "11%",
     "High",
     "Medium(−)",
     "Steel, unoaked",
@@ -420,9 +420,9 @@
     "Meursault and rich-white lovers"
    ],
    [
-    "Ardoisières Silice Rouge 2025",
+    "Maison des Ardoisières Silice Rouge 2025",
     "$11",
-    "≈10%",
+    "11.5%",
     "High",
     "Medium(−)",
     "Steel",
@@ -430,9 +430,9 @@
     "Beaujolais and natural-wine fans"
    ],
    [
-    "Racines Sta. Rita Hills Pinot Noir 2023",
+    "Racines Sta. Rita Hills Cuvée Pinot Noir 2023",
     "$19",
-    "≈13%",
+    "13%",
     "Medium(+)",
     "Medium",
     "18 mo. barrique, ~15% new",
