@@ -4,20 +4,20 @@
  "short": "Dec 7",
  "wines": [
   {
-   "id": "cantzheim",
-   "short": "Saar Riesling",
+   "id": "wittmann",
+   "short": "Riesling trocken",
    "type": "white",
    "price": 12,
-   "wine": "#EDEBB0",
+   "wine": "#EBE6A6",
    "geo": {
     "frame": "germany",
-    "lat": 49.665,
-    "lon": 6.585,
-    "place": "Kanzem",
-    "region": "Saar, Mosel"
+    "lat": 49.7,
+    "lon": 8.25,
+    "place": "Westhofen",
+    "region": "Rheinhessen"
    },
-   "name": "Cantzheim der Gärtner Saar Riesling 2022",
-   "sub": "Mosel Qualitätswein · Saar, Germany",
+   "name": "Wittmann Riesling trocken Estate 2025",
+   "sub": "Rheinhessen Qualitätswein · Westhofen, Germany",
    "facts": [
     [
      "Grape",
@@ -25,38 +25,38 @@
     ],
     [
      "Producer",
-     "Anna & Stephan Reimann, Kanzem"
+     "Philipp Wittmann, Weingut Wittmann (family since 1663)"
     ],
     [
      "Soil",
-     "Blue and red Devonian slate"
+     "Limestone-rich (calcareous) soils"
     ],
     [
      "ABV",
-     "11% · labelled \"Riesling dry\""
+     "13% · trocken (dry)"
     ]
    ],
-   "flag": "<b>The first German wine on the list.</b> Anna Reimann took over a small, old Saar estate whose elderly owner had no heirs; her first vintage was 2016. Her two estate Rieslings are a pair: <b>der Gärtner</b> (\"the gardener\") is the dry one, <b>die Gärtnerin</b> (\"the gardener\", feminine) the feinherb, off-dry one. The back label confirms this bottle is the dry one.",
+   "flag": "<b>A benchmark dry Riesling.</b> Weingut Wittmann has been in the family since 1663; Philipp Wittmann is the 15th generation and a national VDP vice-president. The estate was organic early and fully biodynamic from 2004. This is the entry \"Estate\" wine from its own Westhofen vineyards, the same hands behind the famous Morstein Grosses Gewächs.",
    "factors": [
     [
      "Climate",
-     "Cool continental, at the northern edge of quality viticulture. The Saar is cooler than the main Mosel, so wines are leaner and more acidic. 2022 was hot and dry, so this vintage is riper and rounder than usual for the Saar."
-    ],
-    [
-     "Site",
-     "Steep slopes above the Saar River. der Gärtner leans on Kanzemer Sonnenberg and Wawern; steep, sun-facing slopes plus reflected heat from the river make ripening possible this far north."
+     "Warm, dry and sheltered: Rheinhessen sits in the rain shadow of the Hunsrück and Taunus hills and is one of Germany's warmest regions. Riesling ripens fully, so dry wines with more body and alcohol (13% here) are possible."
     ],
     [
      "Soil",
-     "Slate: dark, heat-retaining and free-draining. It's linked to the smoky, stony character of Saar Riesling."
+     "Limestone-rich soils around Westhofen. Limestone keeps acidity bright and gives a chalky, saline line, different from the slate of the Mosel."
     ],
     [
      "Grape",
-     "Riesling: aromatic, very high acid, no oak needed. Late-ripening, so it needs the best sites."
+     "Riesling: aromatic, high acid, unoaked flavour. Riper here than on the Mosel: more yellow fruit and weight."
     ],
     [
      "Winemaking",
-     "Hands-off: no chaptalisation, many wines spontaneously fermented, low alcohol by design. Organic farming."
+     "Hand-selected grapes, gentle pressing, natural fermentation, mostly in traditional large old wooden casks, then slow ageing on fine lees. Large old wood adds texture, not oak flavour."
+    ],
+    [
+     "Farming",
+     "Biodynamic, low yields, intensive vineyard work. The back label notes sustainable, environmentally sensitive farming."
     ]
    ],
    "sat": {
@@ -65,40 +65,42 @@
      "int": 4,
      "dev": "Youthful",
      "prim": [
-      "lime",
+      "lemon",
       "green apple",
-      "white peach",
-      "mango",
+      "yellow peach",
+      "apricot",
       "white flowers",
-      "ginger",
-      "wet slate"
+      "fresh herbs",
+      "wet stone"
      ],
-     "sec": [],
+     "sec": [
+      "subtle lees texture"
+     ],
      "ter": []
     },
     "pal": {
      "sweet": "Dry",
      "acid": 5,
-     "alc": 1,
-     "body": 2,
+     "alc": 3,
+     "body": 3,
      "fi": 4,
      "fin": 4,
      "chars": [
-      "lime",
-      "green apple",
-      "peach",
-      "slate"
+      "citrus",
+      "yellow peach",
+      "herbs",
+      "saline"
      ]
     }
    },
-   "concl": "<b>Very good.</b> Searing acidity is balanced by ripe 2022 fruit and a creamy texture; slate gives a long, stony finish at low alcohol.",
+   "concl": "<b>Very good.</b> High acidity balanced by ripe yellow fruit and medium body; saline, herbal and long.",
    "ready": "Drink now. Can hold 5–8 years.",
    "pair": [
-    "Spicy Thai or Sichuan",
-    "Fried chicken, pork schnitzel",
-    "Trout, smoked fish"
+    "Thai or Vietnamese dishes",
+    "Roast pork, schnitzel",
+    "Trout, scallops, sushi"
    ],
-   "say": "Dry Riesling from the steep slate slopes of the Saar: lime, peach and stone, light and electric."
+   "say": "Dry Riesling from one of Germany's top biodynamic estates: peach, lemon and herbs on limestone, crisp and saline."
   },
   {
    "id": "boigelot",
@@ -398,15 +400,15 @@
   }
  ],
  "lineup": {
-  "sub": "A dry Saar Riesling, Meursault-sourced Chardonnay, an Alpine Mondeuse and a Burgundian-made California Pinot.",
+  "sub": "A dry Rheinhessen Riesling, Meursault-sourced Chardonnay, an Alpine Mondeuse and a Burgundian-made California Pinot.",
   "rows": [
    [
-    "Cantzheim der Gärtner Riesling 2022",
+    "Wittmann Riesling trocken Estate 2025",
     "$12",
-    "11%",
+    "13%",
     "High",
-    "Medium(−)",
-    "Steel, unoaked",
+    "Medium",
+    "Large old casks, lees",
     "7–10°C / 45–50°F",
     "Albariño, Sancerre, Grüner fans"
    ],
@@ -446,7 +448,7 @@
     "title": "Tasting order for a flight",
     "items": [
      "Riesling → Boigelot → Silice → Racines.",
-     "The lean, low-alcohol Riesling first; the fuller, oaked Chardonnay after it.",
+     "The crisp, unoaked Riesling first; the fuller, barrel-aged Chardonnay after it.",
      "Silice is lighter in body and alcohol than the Pinot, so it goes before it, even though it has more pepper."
     ]
    },
@@ -456,7 +458,7 @@
      "Boigelot vs Lafon (Nov 16): two 2024 Bourgognes from Meursault fruit. Boigelot goes through malo with 12 months on lees; compare it with Chacra's Mainqué (Dec 1), which blocks malo.",
      "Silice vs Apffel Avant la Tempête (Nov 16): Savoie red and white, both low alcohol and Alpine-fresh.",
      "Racines vs Ardhuy Ladoix and Guérin (Nov 23, Oct 28): Burgundian Pinot method, California vs Burgundy sites. Compare with Chacra's Nacha (Dec 1) for Pinot as rosé.",
-     "Cantzheim vs Zárate (Dec 1): two high-acid, cool-climate whites, slate vs granite."
+     "Wittmann vs Zárate (Dec 1): two high-acid whites, limestone vs granite. Both have a salty finish."
     ]
    }
   ]
