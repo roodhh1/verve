@@ -113,7 +113,7 @@
     "place": "Meursault",
     "region": "Côte de Beaune"
    },
-   "name": "Eric Boigelot Bourgogne Côte d'Or Les Millerands 2023",
+   "name": "Eric Boigelot Bourgogne Côte d'Or Les Millerands 2024",
    "sub": "Bourgogne Côte d'Or AOC · Côte de Beaune, Burgundy, France",
    "facts": [
     [
@@ -130,14 +130,14 @@
     ],
     [
      "ABV",
-     "Check the back label"
+     "12.5% · HVE-certified estate"
     ]
    ],
-   "flag": "<b>Meursault in all but name.</b> Les Millerands is a lieu-dit in Meursault; part of it is rated village level, but this is labelled regional. <i>Bourgogne Côte d'Or</i> (created 2017) is a step above plain Bourgogne: the fruit must come from the Côte d'Or itself. Family domaine in Monthélie since 1918; Charles Boigelot (4th generation) took over from his father Eric in 2022.",
+   "flag": "<b>Meursault in all but name.</b> Les Millerands is a lieu-dit in Meursault; part of it is rated village level, but this is labelled regional. <i>Bourgogne Côte d'Or</i> (created 2017) is a step above plain Bourgogne: the fruit must come from the Côte d'Or itself. The 9-hectare family domaine was founded in 1918; Charles Boigelot (4th generation) took over from his father Eric in 2022. <b>Note:</b> Mitch's email says 2023, but the bottle is <b>2024</b>.",
    "factors": [
     [
      "Climate",
-     "Moderate continental: cold winters, warm summers, spring frost and hail risk. 2023 was hot with a very large crop; whites are generous and open, with growers who kept yields in check getting the best balance."
+     "Moderate continental: cold winters, warm summers, spring frost and hail risk. 2024 was very wet: about 50% more summer rain than usual, early mildew and a cold, wet flowering. Whites came through far better than reds, often at about half a normal crop, and are fresh, sleek and moderate in alcohol rather than rich."
     ],
     [
      "Soil",
@@ -153,7 +153,7 @@
     ],
     [
      "Producer",
-     "About 9 ha across Monthélie, Meursault and Volnay; mostly old vines."
+     "9 ha across Monthélie, Meursault and Volnay; mostly old vines. Certified HVE (Haute Valeur Environnementale), France's environmental farming label."
     ]
    ],
    "sat": {
@@ -163,7 +163,8 @@
      "dev": "Youthful",
      "prim": [
       "lemon",
-      "poached pear",
+      "green apple",
+      "pear",
       "white peach",
       "white flowers"
      ],
@@ -176,9 +177,9 @@
     },
     "pal": {
      "sweet": "Dry",
-     "acid": 4,
-     "alc": 3,
-     "body": 4,
+     "acid": 5,
+     "alc": 2,
+     "body": 3,
      "fi": 4,
      "fin": 4,
      "chars": [
@@ -189,14 +190,14 @@
      ]
     }
    },
-   "concl": "<b>Very good.</b> Generous 2023 fruit and creamy lees texture held by medium(+) acidity; nutty finish of good length.",
+   "concl": "<b>Very good.</b> A fresh, sleek 2024: high acidity and moderate alcohol, with lees and barrel adding creamy, nutty texture; long finish.",
    "ready": "Drink now. Can hold 3–5 years.",
    "pair": [
     "White fish in beurre blanc",
     "Roast chicken with herbs",
     "Comté, Gruyère"
    ],
-   "say": "A taste of Meursault at a Bourgogne price: creamy, nutty Chardonnay from a single plot inside the village."
+   "say": "A taste of Meursault at a Bourgogne price: fresh, creamy Chardonnay from a single plot inside the village."
   },
   {
    "id": "silice",
@@ -410,11 +411,11 @@
     "Albariño, Sancerre, Grüner fans"
    ],
    [
-    "Boigelot Les Millerands 2023",
+    "Boigelot Les Millerands 2024",
     "$20",
-    "—",
-    "Medium(+)",
-    "Medium(+)",
+    "12.5%",
+    "High",
+    "Medium",
     "Barrel, lees, MLF",
     "10–13°C / 50–55°F",
     "Meursault and rich-white lovers"
@@ -452,7 +453,7 @@
    {
     "title": "Across the library",
     "items": [
-     "Boigelot vs Lafon (Nov 16): two Bourgognes from Meursault fruit. Boigelot goes through malo with 12 months on lees; compare it with Chacra's Mainqué (Dec 1), which blocks malo.",
+     "Boigelot vs Lafon (Nov 16): two 2024 Bourgognes from Meursault fruit. Boigelot goes through malo with 12 months on lees; compare it with Chacra's Mainqué (Dec 1), which blocks malo.",
      "Silice vs Apffel Avant la Tempête (Nov 16): Savoie red and white, both low alcohol and Alpine-fresh.",
      "Racines vs Ardhuy Ladoix and Guérin (Nov 23, Oct 28): Burgundian Pinot method, California vs Burgundy sites. Compare with Chacra's Nacha (Dec 1) for Pinot as rosé.",
      "Cantzheim vs Zárate (Dec 1): two high-acid, cool-climate whites, slate vs granite."
