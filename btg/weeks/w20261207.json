@@ -205,7 +205,7 @@
    "id": "jobard",
    "short": "Aligoté",
    "type": "white",
-   "price": "?",
+   "price": 20,
    "wine": "#EEE6A6",
    "geo": {
     "frame": "france",
@@ -234,7 +234,7 @@
      "13% · certified organic · Skurnik import"
     ]
    ],
-   "flag": "<b>Burgundy's other white grape, from a Meursault grower.</b> Rémi Jobard (nephew of François Jobard) has run the family domaine in Meursault since 1996; no herbicides or pesticides since 1994, certified organic since 2011. He makes it like his Chardonnays: native yeast, old wood, no new oak. <b>Pours in place of the Boigelot, which sold out.</b> <b>To confirm:</b> glass price, and the vineyard split, which comes from Skurnik's 2021 sheet (80% Pierreclos, 20% Puligny); it may differ in 2023.",
+   "flag": "<b>Burgundy's other white grape, from a Meursault grower.</b> Rémi Jobard (nephew of François Jobard) has run the family domaine in Meursault since 1996; no herbicides or pesticides since 1994, certified organic since 2011. He makes it like his Chardonnays: native yeast, old wood, no new oak. <b>Pours in place of the Boigelot, which sold out.</b> <b>To confirm:</b> the vineyard split comes from Skurnik's 2021 sheet (80% Pierreclos, 20% Puligny); it may differ in 2023.",
    "factors": [
     [
      "Climate",
@@ -523,7 +523,7 @@
    ],
    [
     "Rémi Jobard Bourgogne Aligoté 2023",
-    "$?",
+    "$20",
     "13%",
     "High",
     "Medium(−)",
