@@ -202,6 +202,105 @@
    "say": "A taste of Meursault at a Bourgogne price: fresh, creamy Chardonnay from a single plot inside the village."
   },
   {
+   "id": "jobard",
+   "short": "Aligoté",
+   "type": "white",
+   "price": "?",
+   "wine": "#EEE6A6",
+   "geo": {
+    "frame": "france",
+    "lat": 46.33,
+    "lon": 4.687,
+    "place": "Pierreclos",
+    "region": "Mâconnais"
+   },
+   "name": "Rémi Jobard Bourgogne Aligoté 2023",
+   "sub": "Bourgogne Aligoté AOC · Burgundy, France",
+   "facts": [
+    [
+     "Grape",
+     "100% Aligoté"
+    ],
+    [
+     "Vineyard",
+     "Mostly high-altitude Pierreclos (Mâconnais), some Puligny-Montrachet · 40+-year-old vines"
+    ],
+    [
+     "Ageing",
+     "Steel and large old barrels, then 6 months in tank"
+    ],
+    [
+     "ABV",
+     "13% · certified organic · Skurnik import"
+    ]
+   ],
+   "flag": "<b>Burgundy's other white grape, from a Meursault grower.</b> Rémi Jobard (nephew of François Jobard) has run the family domaine in Meursault since 1996; no herbicides or pesticides since 1994, certified organic since 2011. He makes it like his Chardonnays: native yeast, old wood, no new oak. <b>Pours in place of the Boigelot, which sold out.</b> <b>To confirm:</b> glass price, and the vineyard split, which comes from Skurnik's 2021 sheet (80% Pierreclos, 20% Puligny); it may differ in 2023.",
+   "factors": [
+    [
+     "Climate",
+     "Moderate continental. Pierreclos sits high on the western Mâconnais hills, so the fruit ripens late, around the same time as Aligoté in Meursault, and keeps its acidity. 2023 was warm and very generous in Burgundy: big crops, ripe fruit, and whites with more flesh than usual but still fresh."
+    ],
+    [
+     "Soil",
+     "Granite and clay-limestone in the Pierreclos hills; limestone marl in Puligny. Both keep the wine lean and mineral."
+    ],
+    [
+     "Grape",
+     "Aligoté: naturally high in acid, light and lemony, with a slightly salty, herbal edge. Once mostly used for Kir; old vines and low yields give it real depth."
+    ],
+    [
+     "Winemaking",
+     "Native-yeast fermentation; about half in stainless steel and half in large, older barrels, then 6 months in tank before bottling. No new oak, so the fruit and acid lead, with a little texture from old wood and lees."
+    ],
+    [
+     "Producer",
+     "Small family domaine in Meursault: Bourgogne Blancs from Meursault and Puligny, four high-altitude Meursault lieux-dits and three premier crus. Hands-off cellar, long élevage in foudre and barrique, minimal fining."
+    ]
+   ],
+   "sat": {
+    "app": "Pale lemon",
+    "nose": {
+     "int": 3,
+     "dev": "Youthful",
+     "prim": [
+      "lemon",
+      "green apple",
+      "white peach",
+      "greengage",
+      "white flowers",
+      "mint"
+     ],
+     "sec": [
+      "light lees / bread dough"
+     ],
+     "ter": []
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 5,
+     "alc": 2,
+     "body": 2,
+     "fi": 3,
+     "fin": 3,
+     "chars": [
+      "lemon",
+      "apple",
+      "pear",
+      "white flowers",
+      "chalky / salty finish"
+     ]
+    }
+   },
+   "concl": "<b>Good to very good.</b> Bright, high-acid and focused, with a little more flesh than usual from the warm 2023 vintage; medium finish with a chalky texture.",
+   "ready": "Drink now. Best within 2–3 years.",
+   "pair": [
+    "Oysters, shellfish",
+    "Gougères",
+    "Goat cheese, Comté"
+   ],
+   "say": "Burgundy's other white grape: zippy, lemony and mineral, made by a Meursault grower the same careful way as his Chardonnay."
+  },
+  {
    "id": "silice",
    "short": "Silice Rouge",
    "type": "red",
@@ -400,7 +499,7 @@
   }
  ],
  "lineup": {
-  "sub": "A dry Rheinhessen Riesling, Meursault-sourced Chardonnay, an Alpine Mondeuse and a Burgundian-made California Pinot.",
+  "sub": "A dry Rheinhessen Riesling, a Meursault grower's Aligoté, Meursault-sourced Chardonnay, an Alpine Mondeuse and a Burgundian-made California Pinot.",
   "rows": [
    [
     "Wittmann Riesling trocken Estate 2025",
@@ -421,6 +520,16 @@
     "Barrel, lees, MLF",
     "10–13°C / 50–55°F",
     "Meursault and rich-white lovers"
+   ],
+   [
+    "Rémi Jobard Bourgogne Aligoté 2023",
+    "$?",
+    "13%",
+    "High",
+    "Medium(−)",
+    "Steel + large old barrels",
+    "8–11°C / 46–52°F",
+    "Chablis, Muscadet, Sancerre fans"
    ],
    [
     "Maison des Ardoisières Silice Rouge 2025",
@@ -447,8 +556,8 @@
    {
     "title": "Tasting order for a flight",
     "items": [
-     "Riesling → Boigelot → Silice → Racines.",
-     "The crisp, unoaked Riesling first; the fuller, barrel-aged Chardonnay after it.",
+     "Riesling → Aligoté → Boigelot → Silice → Racines.",
+     "The crisp, unoaked whites first (Riesling, then the Aligoté, which sees only old wood); the fuller, barrel-aged Chardonnay after them.",
      "Silice is lighter in body and alcohol than the Pinot, so it goes before it, even though it has more pepper."
     ]
    },
@@ -456,6 +565,7 @@
     "title": "Across the library",
     "items": [
      "Boigelot vs Lafon (Nov 16): two 2024 Bourgognes from Meursault fruit. Boigelot goes through malo with 12 months on lees; compare it with Chacra's Mainqué (Dec 1), which blocks malo.",
+     "Jobard Aligoté vs Boigelot (this week): two whites from Meursault growers, Aligoté vs Chardonnay. Same village, same old-wood approach; the grape is the difference.",
      "Silice vs Apffel Avant la Tempête (Nov 16): Savoie red and white, both low alcohol and Alpine-fresh.",
      "Racines vs Ardhuy Ladoix and Guérin (Nov 23, Oct 28): Burgundian Pinot method, California vs Burgundy sites. Compare with Chacra's Nacha (Dec 1) for Pinot as rosé.",
      "Wittmann vs Zárate (Dec 1): two high-acid whites, limestone vs granite. Both have a salty finish."
