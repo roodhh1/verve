@@ -1,0 +1,472 @@
+{
+ "weekOf": "2026-12-14",
+ "label": "Week of Dec 14",
+ "short": "Dec 14",
+ "wines": [
+  {
+   "id": "masonroad",
+   "short": "Chenin Blanc",
+   "type": "white",
+   "price": 11,
+   "wine": "#EFE7A8",
+   "geo": {
+    "frame": "southafrica",
+    "lat": -33.72,
+    "lon": 19.02,
+    "place": "Paarl",
+    "region": "Coastal Region"
+   },
+   "name": "Brookdale Mason Road Chenin Blanc 2024",
+   "sub": "WO Paarl · Coastal Region, Western Cape, South Africa",
+   "facts": [
+    [
+     "Grape",
+     "100% Chenin Blanc"
+    ],
+    [
+     "Producer",
+     "Brookdale Estate, Paarl · winemaker Kiara Scott"
+    ],
+    [
+     "Ageing",
+     "Steel, 8 months on lees + ~5% barrel-aged Chenin"
+    ],
+    [
+     "ABV",
+     "12.5% · dry (2.8 g/L RS)"
+    ]
+   ],
+   "flag": "<b>The estate's second label, from one of Paarl's rising names.</b> Brookdale sits on Hawequa Road below the Du Toitskloof mountains; the farm was badly overgrown and neglected when owner Tim Rudd bought it, and old granite vineyards were found underneath. Duncan Savage consults. Winemaker Kiara Scott grew up in Mitchells Plain on the Cape Flats, trained at Elsenburg and through the Cape Winemakers Guild Protégé Programme, then worked for Savage. Mason Road is the everyday range; the Single Vineyard Chenin is the top wine. <b>To confirm:</b> vintage. Details here are from the 2024 tech sheet; a 2025 may be arriving.",
+   "factors": [
+    [
+     "Climate",
+     "Warm Mediterranean: dry, hot summers and wet winters. Paarl is warmer than Stellenbosch, but sites at the foot of the mountains get cooler nights and afternoon shade, which keeps acidity in Chenin."
+    ],
+    [
+     "Soil",
+     "Decomposed granite on the mountain slopes: free-draining and low in fertility, so yields stay modest and the wine stays tight and mineral."
+    ],
+    [
+     "Grape",
+     "Chenin Blanc: high natural acidity, apple, pear and quince, with a waxy, honeyed side as it ripens or ages. South Africa grows more Chenin than any other country, much of it old bush vines."
+    ],
+    [
+     "Winemaking",
+     "Fruit picked cool, destemmed and lightly pressed; free-run juice settled overnight and fermented in stainless steel. Eight months on lees adds texture; about 5% barrel-aged Chenin is blended in before bottling for a little roundness, not oak flavour."
+    ],
+    [
+     "Vines",
+     "A blend of vines planted in 1993 (about 30 years old) and 2016. The older vines give concentration, the young ones freshness."
+    ]
+   ],
+   "sat": {
+    "app": "Pale lemon",
+    "nose": {
+     "int": 3,
+     "dev": "Youthful",
+     "prim": [
+      "green apple",
+      "pear",
+      "quince",
+      "lemon",
+      "white peach",
+      "nectarine",
+      "chamomile"
+     ],
+     "sec": [
+      "light lees / bread dough"
+     ],
+     "ter": []
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 4,
+     "alc": 3,
+     "body": 3,
+     "fi": 3,
+     "fin": 3,
+     "chars": [
+      "green apple",
+      "pear",
+      "stone fruit",
+      "smoky / flinty finish"
+     ]
+    }
+   },
+   "concl": "<b>Good to very good.</b> Fresh, clean Chenin with crisp apple and pear, lees texture and a slightly smoky, mineral finish; balanced and easy to drink.",
+   "ready": "Drink now. Best within 2–3 years.",
+   "pair": [
+    "Fish tacos, fried calamari",
+    "Thai green curry, pork belly bao",
+    "Chicken salad, goat cheese"
+   ],
+   "say": "South African Chenin from the granite slopes of Paarl: crisp apple and pear with a smoky, mineral edge, from one of the Cape's young star winemakers."
+  },
+  {
+   "id": "jobard",
+   "short": "Aligoté",
+   "type": "white",
+   "price": 20,
+   "wine": "#EEE6A6",
+   "geo": {
+    "frame": "france",
+    "lat": 46.33,
+    "lon": 4.687,
+    "place": "Pierreclos",
+    "region": "Mâconnais"
+   },
+   "name": "Rémi Jobard Bourgogne Aligoté 2023",
+   "sub": "Bourgogne Aligoté AOC · Burgundy, France",
+   "facts": [
+    [
+     "Grape",
+     "100% Aligoté"
+    ],
+    [
+     "Vineyard",
+     "Mostly high-altitude Pierreclos (Mâconnais), some Puligny-Montrachet · 40+-year-old vines"
+    ],
+    [
+     "Ageing",
+     "Steel and large old barrels, then 6 months in tank"
+    ],
+    [
+     "ABV",
+     "13% · certified organic · Skurnik import"
+    ]
+   ],
+   "flag": "<b>Burgundy's other white grape, from a Meursault grower.</b> Rémi Jobard (nephew of François Jobard) has run the family domaine in Meursault since 1996; no herbicides or pesticides since 1994, certified organic since 2011. He makes it like his Chardonnays: native yeast, old wood, no new oak. <b>Back from Dec 7</b>, when it replaced the sold-out Boigelot. <b>To confirm:</b> the vineyard split comes from Skurnik's 2021 sheet (80% Pierreclos, 20% Puligny); it may differ in 2023.",
+   "factors": [
+    [
+     "Climate",
+     "Moderate continental. Pierreclos sits high on the western Mâconnais hills, so the fruit ripens late, around the same time as Aligoté in Meursault, and keeps its acidity. 2023 was warm and very generous in Burgundy: big crops, ripe fruit, and whites with more flesh than usual but still fresh."
+    ],
+    [
+     "Soil",
+     "Granite and clay-limestone in the Pierreclos hills; limestone marl in Puligny. Both keep the wine lean and mineral."
+    ],
+    [
+     "Grape",
+     "Aligoté: naturally high in acid, light and lemony, with a slightly salty, herbal edge. Once mostly used for Kir; old vines and low yields give it real depth."
+    ],
+    [
+     "Winemaking",
+     "Native-yeast fermentation; about half in stainless steel and half in large, older barrels, then 6 months in tank before bottling. No new oak, so the fruit and acid lead, with a little texture from old wood and lees."
+    ],
+    [
+     "Producer",
+     "Small family domaine in Meursault: Bourgogne Blancs from Meursault and Puligny, four high-altitude Meursault lieux-dits and three premier crus. Hands-off cellar, long élevage in foudre and barrique, minimal fining."
+    ]
+   ],
+   "sat": {
+    "app": "Pale lemon",
+    "nose": {
+     "int": 3,
+     "dev": "Youthful",
+     "prim": [
+      "lemon",
+      "green apple",
+      "white peach",
+      "greengage",
+      "white flowers",
+      "mint"
+     ],
+     "sec": [
+      "light lees / bread dough"
+     ],
+     "ter": []
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 5,
+     "alc": 2,
+     "body": 2,
+     "fi": 3,
+     "fin": 3,
+     "chars": [
+      "lemon",
+      "apple",
+      "pear",
+      "white flowers",
+      "chalky / salty finish"
+     ]
+    }
+   },
+   "concl": "<b>Good to very good.</b> Bright, high-acid and focused, with a little more flesh than usual from the warm 2023 vintage; medium finish with a chalky texture.",
+   "ready": "Drink now. Best within 2–3 years.",
+   "pair": [
+    "Oysters, shellfish",
+    "Gougères",
+    "Goat cheese, Comté"
+   ],
+   "say": "Burgundy's other white grape: zippy, lemony and mineral, made by a Meursault grower the same careful way as his Chardonnay."
+  },
+  {
+   "id": "bandol",
+   "short": "Bandol Rosé",
+   "type": "rose",
+   "price": 16,
+   "wine": "#F2B9A4",
+   "name": "Domaine du Gros 'Noré Bandol Rosé 2025",
+   "sub": "Bandol AOC · Provence, France",
+   "facts": [
+    [
+     "Grapes",
+     "50% Mourvèdre, 30% Cinsault, 20% Grenache"
+    ],
+    [
+     "Producer",
+     "Alain Pascal, La Cadière d'Azur"
+    ],
+    [
+     "Soil",
+     "Clay-limestone slopes"
+    ],
+    [
+     "Importer",
+     "Kermit Lynch"
+    ]
+   ],
+   "flag": "<b>Imported by Kermit Lynch</b>, one of the great champions of Provence and Bandol. Alain Pascal is a former boxer who sold his grapes to other estates before bottling his own in 1997. <b>Back from Nov 9</b>, same 2025 vintage unless the bottle says otherwise. <b>To confirm:</b> ABV (check the back label).",
+   "factors": [
+    [
+     "Climate",
+     "Warm Mediterranean, but the amphitheatre of slopes faces the sea, and the Mistral and sea breezes cool the vines. Mourvèdre, a very late ripener, needs this heat to ripen."
+    ],
+    [
+     "Soil",
+     "Clay and limestone terraces around La Cadière d'Azur. Poor, well-drained soils hold yields low (about 30 hl/ha)."
+    ],
+    [
+     "Grapes",
+     "Mourvèdre gives structure, savoury herbs and age-worthiness. Cinsault adds freshness and red fruit; Grenache adds body and strawberry."
+    ],
+    [
+     "Winemaking",
+     "Recent vintages: Grenache and Cinsault get a short maceration, Mourvèdre is direct-pressed, then blended. Fermented in concrete or steel, no wood, bottled in spring."
+    ],
+    [
+     "Vines",
+     "About 30-year-old vines, farmed without herbicides."
+    ]
+   ],
+   "sat": {
+    "app": "Pale salmon",
+    "nose": {
+     "int": 4,
+     "dev": "Youthful",
+     "prim": [
+      "strawberry",
+      "red currant",
+      "blood orange",
+      "peach",
+      "garrigue herbs",
+      "white flowers",
+      "sea salt"
+     ],
+     "sec": [],
+     "ter": []
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 4,
+     "tan": 1,
+     "alc": 2,
+     "body": 4,
+     "fi": 4,
+     "fin": 4,
+     "chars": [
+      "red fruit",
+      "citrus peel",
+      "herbs",
+      "saline"
+     ]
+    }
+   },
+   "concl": "<b>Very good.</b> Structured, savoury and long for a rosé; Mourvèdre gives grip and weight that most Provence pinks lack.",
+   "ready": "Drink now, but has potential for ageing (a few years).",
+   "pair": [
+    "Bouillabaisse, grilled fish",
+    "Salmon, swordfish, scallops",
+    "Tapenade, fried snacks"
+   ],
+   "say": "Provence rosé with backbone: Mourvèdre-led Bandol, savoury and salty, with blood orange and herbs. It can even age.",
+   "geo": {
+    "frame": "france",
+    "lat": 43.2,
+    "lon": 5.75,
+    "place": "La Cadière d'Azur",
+    "region": "Bandol"
+   }
+  },
+  {
+   "id": "albe",
+   "short": "Barolo",
+   "type": "red",
+   "price": 18,
+   "wine": "#8E3A36",
+   "geo": {
+    "frame": "italy",
+    "lat": 44.598,
+    "lon": 7.927,
+    "place": "Vergne",
+    "region": "Barolo"
+   },
+   "name": "G.D. Vajra Barolo 'Albe' 2022",
+   "sub": "Barolo DOCG · Langhe, Piedmont, Italy",
+   "facts": [
+    [
+     "Grape",
+     "100% Nebbiolo"
+    ],
+    [
+     "Vineyards",
+     "Fossati, Coste di Vergne, La Volta (Barolo) · 380–480 m"
+    ],
+    [
+     "Ageing",
+     "22 months large Slavonian oak botti"
+    ],
+    [
+     "ABV",
+     "15% (importer sheet) · certified organic"
+    ]
+   ],
+   "flag": "<b>A real Barolo at a glass price.</b> Aldo Vaira founded the estate in Vergne, the highest hamlet of the Barolo commune, in 1972 and named it after his father, Giuseppe Domenico. It is farmed organically and now run by Aldo and Milena with their children. <i>Albe</i> means \"dawns\": the vineyards are high enough to catch the first light. It is a blend of three sites, so it shows the village style rather than one cru. <b>To confirm:</b> vintage. US shops now sell the 2022; Mitch did not say. 15% is the importer's figure: check the back label.",
+   "factors": [
+    [
+     "Climate",
+     "Moderate continental, with autumn fog. 2022 was one of the driest seasons in 60 years: early budburst, June hail that cut Vajra's crop by about 30%, and a hot, dry summer. Old vines and high, cool sites like these coped best. Expect riper fruit and higher alcohol, with the altitude keeping the wine fresh."
+    ],
+    [
+     "Soil",
+     "Calcareous marls: Sant'Agata fossil marls in Fossati and La Volta, limestone marl in Coste di Vergne. Barolo's western side on these soils gives perfumed, more elegant wines than the sandstone of Serralunga."
+    ],
+    [
+     "Grape",
+     "Nebbiolo: thin skins, so pale colour, but high acid and high tannin. Rose, violet, red cherry and orange peel when young; tar, leather and dried herbs with age."
+    ],
+    [
+     "Winemaking",
+     "Hand-picked from late September to mid-October, sorted three times. Fermented in custom vertical wooden vats with a long skin maceration (about five weeks on average), malolactic in steel the next spring, then 22 months in large old Slavonian oak. Bottled June 2025."
+    ],
+    [
+     "Rules",
+     "Barolo DOCG: 100% Nebbiolo, at least 38 months of ageing (18 in wood) before release, minimum 13% ABV. Langhe Nebbiolo has no such minimums, which is why it is lighter and fruitier."
+    ]
+   ],
+   "sat": {
+    "app": "Pale garnet",
+    "nose": {
+     "int": 4,
+     "dev": "Youthful",
+     "prim": [
+      "red cherry",
+      "raspberry",
+      "strawberry",
+      "rose petal",
+      "violet",
+      "orange peel"
+     ],
+     "sec": [
+      "cedar",
+      "tobacco",
+      "sweet spice (large oak)"
+     ],
+     "ter": [
+      "light balsamic note"
+     ]
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 5,
+     "tan": 4,
+     "alc": 5,
+     "body": 4,
+     "fi": 4,
+     "fin": 4,
+     "chars": [
+      "red cherry",
+      "rose",
+      "orange peel",
+      "tobacco",
+      "spice"
+     ]
+    }
+   },
+   "concl": "<b>Very good to outstanding.</b> High acidity, ripe but fine-grained tannins and high alcohol, balanced by vivid red fruit and floral lift; complex and long.",
+   "ready": "Can drink now (decant or give it air), but has potential for ageing (10+ years).",
+   "pair": [
+    "Tajarin with butter and truffle, or ragù",
+    "Braised short rib, beef in Barolo",
+    "Mushroom risotto",
+    "Parmigiano, aged Castelmagno"
+   ],
+   "say": "Barolo from the top of the hill: rose, cherry and orange peel with fine, grippy tannins, from an organic family estate in Vergne."
+  }
+ ],
+ "lineup": {
+  "sub": "A granite-grown Paarl Chenin, a Meursault grower's Aligoté, a Mourvèdre-led Bandol rosé and an organic Barolo from Vergne.",
+  "rows": [
+   [
+    "Brookdale Mason Road Chenin Blanc 2024",
+    "$11",
+    "12.5%",
+    "Medium(+)",
+    "Medium",
+    "Steel, 8 mo. lees, ~5% barrel",
+    "8–10°C / 46–50°F",
+    "Sauvignon Blanc and Pinot Grigio drinkers"
+   ],
+   [
+    "Rémi Jobard Bourgogne Aligoté 2023",
+    "$20",
+    "13%",
+    "High",
+    "Medium(−)",
+    "Steel + large old barrels",
+    "8–11°C / 46–52°F",
+    "Chablis, Muscadet, Sancerre fans"
+   ],
+   [
+    "Gros 'Noré Bandol Rosé 2025",
+    "$16",
+    "—",
+    "Medium(+)",
+    "Medium(+)",
+    "Concrete / steel",
+    "10–12°C / 50–54°F",
+    "Rosé drinkers who want a food wine"
+   ],
+   [
+    "G.D. Vajra Barolo 'Albe' 2022",
+    "$18",
+    "15%",
+    "High",
+    "Medium(+)",
+    "22 mo. large Slavonian oak",
+    "16–18°C / 61–64°F (decant)",
+    "Burgundy and big-red drinkers alike"
+   ]
+  ],
+  "blocks": [
+   {
+    "title": "Tasting order for a flight",
+    "items": [
+     "Aligoté → Chenin → Bandol Rosé → Barolo.",
+     "The Aligoté is the lightest and sharpest; the Chenin's lees and splash of barrel give it a little more weight.",
+     "The rosé has real body and grip from Mourvèdre, so it bridges to the Barolo. Finish on the Nebbiolo: its tannin and 15% alcohol would flatten everything after it."
+    ]
+   },
+   {
+    "title": "Across the library",
+    "items": [
+     "Vajra Albe vs Castello di Verduno Langhe Nebbiolo (Nov 3): same grape, two villages apart. Barolo rules (38 months, more wood, riper sites) vs Langhe Nebbiolo. Compare tannin and colour: both pale, very different grip.",
+     "Mason Road Chenin vs Ferrando Erbaluce (Nov 3) and Jobard Aligoté (this week): three high-acid whites from grapes that used to be overlooked.",
+     "Bandol vs Bedrock Ode to Lulu (Nov 16): Mourvèdre-led rosé, Provence vs California.",
+     "First South African wine on the list: compare the warm-climate Chenin with Wittmann's Riesling (Dec 7) for how much acid a warm site can keep."
+    ]
+   }
+  ]
+ }
+}
