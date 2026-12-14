@@ -40,6 +40,10 @@ FRAMES = {
                  "cities": [["San Francisco", 37.775, -122.419], ["Sacramento", 38.582, -121.494],
                             ["Los Angeles", 34.052, -118.244], ["San Diego", 32.716, -117.161]],
                  "sea": [["Pacific", 35.2, -123.6]]},
+  "southafrica": {"title": "South Africa · Western Cape", "bbox": [16.6, -35.6, 23.0, -31.4], "focus": ["ZAF"],
+                 "cities": [["Cape Town", -33.925, 18.424], ["Worcester", -33.646, 19.448],
+                            ["Hermanus", -34.418, 19.235], ["Saldanha", -33.010, 17.944], ["Oudtshoorn", -33.590, 22.201]],
+                 "sea": [["Atlantic", -32.4, 17.2], ["Indian Ocean", -34.75, 22.0]]},
 }
 
 def load(name):
