@@ -1,0 +1,469 @@
+{
+ "weekOf": "2026-12-21",
+ "label": "Week of Dec 21",
+ "short": "Dec 21",
+ "wines": [
+  {
+   "id": "fourny",
+   "short": "Champagne",
+   "type": "sparkling",
+   "price": 21,
+   "wine": "#F1E3A6",
+   "geo": {
+    "frame": "france",
+    "lat": 48.906,
+    "lon": 4.003,
+    "place": "Vertus",
+    "region": "Côte des Blancs"
+   },
+   "name": "Veuve Fourny & Fils Blanc de Blancs Extra Brut 1er Cru NV",
+   "sub": "Champagne AOC, Premier Cru · Côte des Blancs, France",
+   "facts": [
+    [
+     "Grape",
+     "100% Chardonnay (Blanc de Blancs)"
+    ],
+    [
+     "Vineyards",
+     "Vertus 1er Cru · chalk · ~40-year-old vines"
+    ],
+    [
+     "Style",
+     "Extra Brut (0–6 g/L sugar) · ~2½ years in bottle before release"
+    ],
+    [
+     "ABV",
+     "12% · Kermit Lynch import"
+    ]
+   ],
+   "flag": "<b>The first sparkling wine on the list, and a family Champagne.</b> The Fourny family has grown grapes in Vertus since 1856; brothers Charles-Henry and Emmanuel have made the wines since 1993, from their own vineyards in the village rather than from bought-in fruit like the big houses. Check the small print on the label for the status code: <b>RM</b> (<i>récoltant-manipulant</i>) means a grower making wine only from its own grapes, <b>NM</b> a house that also buys some. Mitch's email says \"Fourny et Fils\"; the label is <b>Veuve Fourny & Fils</b>. Very low dosage, no added sulphur during vinification, unfined and unfiltered. The exact dosage and disgorgement date are usually on the back label: a photo would confirm them.",
+   "factors": [
+    [
+     "Climate",
+     "Cool continental at the northern limit of vine growing (around 49°N), so the base wine is very high in acid and low in alcohol, ideal for sparkling wine. Blending several years (non-vintage) evens out the hard years."
+    ],
+    [
+     "Soil",
+     "Chalk: Vertus sits at the southern end of the Côte des Blancs, where the chalk comes close to the surface. Chalk holds water for dry summers and drains in wet ones, and is linked with the lean, linear, mineral Blanc de Blancs style."
+    ],
+    [
+     "Grape",
+     "Chardonnay only (Blanc de Blancs): lemon, green apple and white flowers when young, with brioche and toast after time on lees. Lighter and more precise than Pinot-based Champagne."
+    ],
+    [
+     "Winemaking",
+     "Traditional method: a still base wine (part aged in old Burgundy barrels) gets a second fermentation in the bottle, then ages on its lees about 2½ years before release. The dead yeast (autolysis) gives bread, brioche and a finer mousse."
+    ],
+    [
+     "Rules",
+     "Sweetness by dosage: Brut Nature 0–3 g/L, Extra Brut 0–6, Brut under 12. Vertus is one of 42 Premier Cru villages; the Côte des Blancs grands crus (Cramant, Avize, Oger, Le Mesnil) lie just to the north."
+    ]
+   ],
+   "sat": {
+    "app": "Pale lemon, fine bubbles",
+    "nose": {
+     "int": 3,
+     "dev": "Developing",
+     "prim": [
+      "lemon",
+      "green apple",
+      "white peach",
+      "white flowers"
+     ],
+     "sec": [
+      "brioche",
+      "toast",
+      "bread dough"
+     ],
+     "ter": [
+      "hazelnut"
+     ]
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 5,
+     "alc": 2,
+     "body": 2,
+     "fi": 3,
+     "mousse": "Delicate",
+     "fin": 4,
+     "chars": [
+      "lemon",
+      "green apple",
+      "brioche",
+      "chalky, saline finish"
+     ]
+    }
+   },
+   "concl": "<b>Very good.</b> Bone-dry, high-acid and precise, with fine mousse, citrus and lees-driven brioche, and a long chalky finish.",
+   "ready": "Drink now. Can hold a few years.",
+   "pair": [
+    "Oysters, caviar, smoked salmon",
+    "Fried chicken, potato chips",
+    "Aged Comté, Brillat-Savarin"
+   ],
+   "say": "Grower Champagne from a family that has farmed Vertus since 1856: all Chardonnay, almost no sugar, lemon and brioche with a chalky finish."
+  },
+  {
+   "id": "savary",
+   "short": "Chablis",
+   "type": "white",
+   "price": 15,
+   "wine": "#EDE7A9",
+   "geo": {
+    "frame": "france",
+    "lat": 47.873,
+    "lon": 3.783,
+    "place": "Maligny",
+    "region": "Chablis"
+   },
+   "name": "Famille Savary Chablis 2025",
+   "sub": "Chablis AOC · Burgundy, France",
+   "facts": [
+    [
+     "Grape",
+     "100% Chardonnay"
+    ],
+    [
+     "Producer",
+     "Olivier & Francine Savary, Maligny · founded 1984"
+    ],
+    [
+     "Soil",
+     "Kimmeridgian limestone and marl"
+    ],
+    [
+     "ABV",
+     "~12.5% (2023 figure; check the 2025 label) · Kermit Lynch import"
+    ]
+   ],
+   "flag": "<b>Unoaked Chardonnay at its most mineral.</b> Olivier and Francine Savary started in 1984 with no vines of their own, sharecropping and selling to négociants, until Jean-Marie Raveneau (one of Chablis' two legendary names) pushed them to bottle their own wine. Today about 16 ha in Maligny, at the northern end of the appellation, including the premier crus Fourchaume and Vaillons; all vines are over 20 years old. <b>Imported by Kermit Lynch</b>, the same importer as last week's Gros 'Noré. The 2025 vintage and ABV are not yet on Kermit Lynch's sheet: a back-label photo would confirm the ABV.",
+   "factors": [
+    [
+     "Climate",
+     "Cool continental, the northernmost part of Burgundy and closer to Champagne than to Beaune. Spring frost is the big risk. 2025 was warm and dry with two heatwaves; the August one shut the vines down, which kept acidity. Expect a sunnier, rounder Chablis than the sharp 2024s, still with moderate alcohol."
+    ],
+    [
+     "Soil",
+     "Kimmeridgian: limestone and marl full of tiny fossilised oyster shells (Exogyra virgula), the same band of rock that runs under Sancerre and the Aube. It is the source of Chablis' saline, 'oyster shell' character."
+    ],
+    [
+     "Grape",
+     "Chardonnay: neutral on its own, so it shows site and winemaking. In a cool climate without oak: green apple, lemon and white flowers, with high acidity."
+    ],
+    [
+     "Winemaking",
+     "Alcoholic and malolactic fermentation in stainless steel, then aged on fine lees. Full malolactic softens the acid slightly and adds texture; no oak (only their Vieilles Vignes sees some), so the fruit and minerality lead."
+    ],
+    [
+     "Rules",
+     "Chablis has four tiers: Petit Chablis, Chablis, Premier Cru and Grand Cru. Village Chablis is grown mostly on Kimmeridgian slopes; Petit Chablis sits on the younger Portlandian limestone."
+    ]
+   ],
+   "sat": {
+    "app": "Pale lemon, green glints",
+    "nose": {
+     "int": 3,
+     "dev": "Youthful",
+     "prim": [
+      "green apple",
+      "lemon",
+      "pear",
+      "white flowers",
+      "wet stone",
+      "oyster shell"
+     ],
+     "sec": [
+      "light lees / bread dough"
+     ],
+     "ter": []
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 5,
+     "alc": 2,
+     "body": 3,
+     "fi": 3,
+     "fin": 3,
+     "chars": [
+      "green apple",
+      "lemon",
+      "pear",
+      "saline, chalky finish"
+     ]
+    }
+   },
+   "concl": "<b>Good to very good.</b> Clean, focused Chablis: apple and lemon with a saline, chalky finish and high acidity, a touch rounder in the warm 2025 vintage.",
+   "ready": "Drink now. Can hold 3–4 years.",
+   "pair": [
+    "Oysters, shellfish",
+    "Gougères, Chaource",
+    "Roast chicken, fish in beurre blanc"
+   ],
+   "say": "Chardonnay without the oak: Chablis from a Raveneau-mentored family, apple, lemon and that salty, oyster-shell finish."
+  },
+  {
+   "id": "sancerre",
+   "short": "Sancerre",
+   "type": "white",
+   "price": 19,
+   "wine": "#ECE6A8",
+   "geo": {
+    "frame": "france",
+    "lat": 47.3,
+    "lon": 2.84,
+    "place": "Sancerre",
+    "region": "Loire Valley"
+   },
+   "name": "Domaine Laporte Sancerre Les Garennes 2025",
+   "sub": "Sancerre AOC · Central Loire, France",
+   "facts": [
+    [
+     "Grape",
+     "100% Sauvignon Blanc"
+    ],
+    [
+     "Site",
+     "Les Garennes, single vineyard south of Sancerre village"
+    ],
+    [
+     "Soil",
+     "Caillottes: stony Jurassic limestone"
+    ],
+    [
+     "Farming",
+     "Certified organic · 13.5%"
+    ]
+   ],
+   "flag": "<b>\"Terroir du Jurassique\" and the fossil shells on the label</b> point to the soil: Jurassic limestone formed from ancient seabeds, full of fossilised shells. Les Garennes grows on caillottes, the small limestone pebbles that give Sancerre its most fragrant style. Founded in 1850 in Saint-Satur, the estate has belonged to the Bourgeois family of Chavignol since 1986. <b>Back from Nov 23</b>, now $19 a glass (was $20). The email doesn't give the vintage; this card assumes the same <b>2025</b> bottle at 13.5% — check the label.",
+   "factors": [
+    [
+     "Climate",
+     "Cool continental, far from the sea. Short, sometimes cool summers keep acidity high and alcohol moderate."
+    ],
+    [
+     "Soil",
+     "Sancerre has three soils: caillottes (stony limestone), terres blanches (Kimmeridgian marl) and silex (flint). Caillottes give the most aromatic, early-drinking wines; flint gives smokier, tighter ones."
+    ],
+    [
+     "Grape",
+     "Sauvignon Blanc: aromatic, high acid, with citrus, green apple, gooseberry and grassy or flinty notes. In the Loire it's leaner and more mineral than in New Zealand."
+    ],
+    [
+     "Winemaking",
+     "Fermented and aged in stainless steel to protect fresh aromas. No oak."
+    ],
+    [
+     "Producer",
+     "Laporte vinifies each soil separately: Le Rochoy on flint, La Comtesse on marl, Les Garennes on caillottes."
+    ]
+   ],
+   "sat": {
+    "app": "Pale lemon, green glints",
+    "nose": {
+     "int": 4,
+     "dev": "Youthful",
+     "prim": [
+      "lemon",
+      "grapefruit",
+      "green apple",
+      "gooseberry",
+      "white flowers",
+      "cut grass",
+      "wet stone"
+     ],
+     "sec": [],
+     "ter": []
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 5,
+     "alc": 2,
+     "body": 2,
+     "fi": 4,
+     "fin": 4,
+     "chars": [
+      "citrus",
+      "green apple",
+      "gooseberry",
+      "chalky"
+     ]
+    }
+   },
+   "concl": "<b>Very good.</b> Pronounced, pure Sauvignon fruit balanced by high acidity and a chalky, mineral finish; clean and precise.",
+   "ready": "Drink now. Can hold 2–3 years.",
+   "pair": [
+    "Crottin de Chavignol (goat cheese)",
+    "Oysters, ceviche",
+    "Asparagus, green salads"
+   ],
+   "say": "Classic Sancerre from an organic single vineyard: grapefruit, gooseberry and chalk. The benchmark for Sauvignon Blanc."
+  },
+  {
+   "id": "santaduc",
+   "short": "Vacqueyras",
+   "type": "red",
+   "price": 15,
+   "wine": "#7A2632",
+   "geo": {
+    "frame": "france",
+    "lat": 44.139,
+    "lon": 4.983,
+    "place": "Vacqueyras",
+    "region": "Southern Rhône"
+   },
+   "name": "Domaine Santa Duc Vacqueyras 'Les Aubes' 2024",
+   "sub": "Vacqueyras AOC · Southern Rhône, France",
+   "facts": [
+    [
+     "Grapes",
+     "80% Grenache, 20% Syrah"
+    ],
+    [
+     "Sites",
+     "Les Aubes (sand) and La Ponche (limestone) · ~1.5 ha · ~60-year-old vines"
+    ],
+    [
+     "Ageing",
+     "18 months in large Stockinger foudres + terracotta jars"
+    ],
+    [
+     "Farming",
+     "Organic and biodynamic · ABV not confirmed"
+    ]
+   ],
+   "flag": "<b>A Gigondas family's Vacqueyras.</b> Santa Duc was founded in 1874 in Gigondas, the next village up; Yves Gras built its reputation, and his son Benjamin (sixth generation, trained in Dijon, with stints at Domaine de la Romanée-Conti and Vega Sicilia) has worked alongside him since 2017. The estate is certified organic and fully biodynamic since 2016, and moved from new barriques to big Austrian foudres and clay jars for a fresher, less oaky style. <i>Les Aubes</i> is the name of the main parcel. Blend and ageing are from recent vintages; the 2024 ABV isn't published yet: a back-label photo would confirm it.",
+   "factors": [
+    [
+     "Climate",
+     "Warm Mediterranean with the Mistral, which dries the vines and cuts disease. 2024 was a hard, small vintage in the south: a wet spring, mildew, and coulure on the Grenache, then heat spikes in August and a late, relaxed harvest. Expect juicier, fresher, more moderate wines than usual."
+    ],
+    [
+     "Soil",
+     "Les Aubes is sandy, with a little clay; La Ponche is limestone. Sand gives perfumed, silky, lighter-tannin Grenache; limestone adds freshness and structure."
+    ],
+    [
+     "Grapes",
+     "Grenache brings red fruit (strawberry, raspberry, kirsch), spice and warmth with soft tannins; Syrah adds colour, dark fruit, pepper and backbone."
+    ],
+    [
+     "Winemaking",
+     "Hand-picked and sorted twice, mostly destemmed, a cold soak of about a week, then 20–30 days of fermentation in steel. Aged 18 months in large Stockinger foudres (3,600 L) and terracotta jars: oxygen without oak flavour."
+    ],
+    [
+     "Rules",
+     "Vacqueyras became its own cru in 1990: red must be at least 50% Grenache plus Syrah and/or Mourvèdre. It sits between Gigondas and Beaumes-de-Venise, below the Dentelles de Montmirail."
+    ]
+   ],
+   "sat": {
+    "app": "Medium ruby",
+    "nose": {
+     "int": 4,
+     "dev": "Youthful",
+     "prim": [
+      "raspberry",
+      "kirsch",
+      "blackberry",
+      "plum",
+      "garrigue herbs",
+      "black pepper"
+     ],
+     "sec": [
+      "sweet spice"
+     ],
+     "ter": []
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 3,
+     "tan": 3,
+     "alc": 3,
+     "body": 4,
+     "fi": 4,
+     "fin": 4,
+     "chars": [
+      "red cherry",
+      "raspberry",
+      "blackberry",
+      "pepper",
+      "herbs"
+     ]
+    }
+   },
+   "concl": "<b>Very good.</b> Ripe red and black fruit with garrigue and pepper, medium(+) body and supple tannins; fresher and lighter in alcohol than a typical warm vintage.",
+   "ready": "Drink now (a little air helps), but has potential for ageing (5–8 years).",
+   "pair": [
+    "Lamb with herbes de Provence",
+    "Daube, braised beef",
+    "Grilled sausages, ratatouille"
+   ],
+   "say": "Southern Rhône Grenache from an organic, biodynamic Gigondas family: red fruit, pepper and garrigue, aged in big casks and clay jars rather than new oak."
+  }
+ ],
+ "lineup": {
+  "sub": "A grower Blanc de Blancs from Vertus, two Kimmeridgian whites (Chablis and Sancerre) and a biodynamic Vacqueyras: all France this week.",
+  "rows": [
+   [
+    "Veuve Fourny Blanc de Blancs Extra Brut 1er Cru NV",
+    "$21",
+    "12%",
+    "High",
+    "Medium(−)",
+    "Part old Burgundy barrels · ~2½ yrs on lees",
+    "6–8°C / 43–46°F",
+    "Prosecco and Cava drinkers ready to trade up"
+   ],
+   [
+    "Famille Savary Chablis 2025",
+    "$15",
+    "~12.5%",
+    "High",
+    "Medium",
+    "Steel, full MLF, lees",
+    "8–10°C / 46–50°F",
+    "Pinot Grigio and Sauvignon Blanc fans; 'no oaky Chardonnay' guests"
+   ],
+   [
+    "Laporte Sancerre Les Garennes 2025",
+    "$19",
+    "13.5%",
+    "High",
+    "Medium(−)",
+    "Steel",
+    "8–10°C / 46–50°F",
+    "Sauvignon Blanc drinkers, NZ fans"
+   ],
+   [
+    "Santa Duc Vacqueyras 'Les Aubes' 2024",
+    "$15",
+    "TBC",
+    "Medium",
+    "Medium(+)",
+    "18 mo. large foudre + clay jars",
+    "15–17°C / 59–63°F",
+    "Côtes du Rhône, Grenache and Malbec drinkers"
+   ]
+  ],
+  "blocks": [
+   {
+    "title": "Tasting order for a flight",
+    "items": [
+     "Champagne → Sancerre → Chablis → Vacqueyras.",
+     "Start with the bubbles: lowest dosage, highest acid, cleanest palate.",
+     "Sancerre's aromatic Sauvignon comes before Chablis, whose malolactic and lees give it a little more texture.",
+     "Finish on the Vacqueyras: Grenache's warmth and tannin would flatten the whites."
+    ]
+   },
+   {
+    "title": "Across the library",
+    "items": [
+     "Chablis vs Sancerre (this week): same Kimmeridgian/Jurassic limestone belt, two grapes. Taste how the soil's saline, chalky edge shows in both Chardonnay and Sauvignon Blanc.",
+     "Champagne vs Chablis (this week): both cool-climate, chalk-and-limestone Chardonnay. The Champagne adds bubbles, lees autolysis and even sharper acid.",
+     "Chablis vs Lafon Bourgogne Blanc (Nov 16) and Boigelot Les Millerands (Dec 7): unoaked northern Chardonnay vs Côte d'Or Chardonnay with some barrel.",
+     "Vacqueyras vs Gros 'Noré Bandol (Nov 9, Dec 14): Southern French Grenache blends, one red, one rosé; both shaped by the Mistral.",
+     "Laporte Sancerre is back from Nov 23: compare notes with what you wrote then."
+    ]
+   }
+  ]
+ }
+}
