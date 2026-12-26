@@ -1,0 +1,463 @@
+{
+ "weekOf": "2026-12-28",
+ "label": "Week of Dec 28",
+ "short": "Dec 28",
+ "wines": [
+  {
+   "id": "pietraluce",
+   "short": "Franciacorta",
+   "type": "sparkling",
+   "price": 15,
+   "wine": "#F1E3A6",
+   "geo": {
+    "frame": "italy",
+    "lat": 45.57,
+    "lon": 10.03,
+    "place": "Calino",
+    "region": "Franciacorta, Lombardy"
+   },
+   "name": "Pietraluce Franciacorta Brut NV",
+   "sub": "Franciacorta DOCG · Lombardy, Italy",
+   "facts": [
+    [
+     "Grape",
+     "100% Chardonnay"
+    ],
+    [
+     "Producer",
+     "Savoldi family, Calino · founded 2018 · 8 ha, organic"
+    ],
+    [
+     "Style",
+     "Brut, ~3 g/L dosage · at least 24 months on lees"
+    ],
+    [
+     "ABV",
+     "12.5% (retailer sheet; check the label)"
+    ]
+   ],
+   "flag": "<b>Italy's answer to Champagne, not to Prosecco.</b> Franciacorta gets its second fermentation in the bottle, like Champagne; Prosecco usually gets it in a tank. Pietraluce (\"light stone\") is a young family estate: the Savoldi family founded it in 2018 in Calino, with 8 organic hectares and about 60,000 bottles a year. <b>Labelled Brut, but very dry:</b> the published dosage is about 3 g/L, low enough to qualify as Extra Brut. Dosage, ageing and ABV come from an Italian retailer's sheet and can change between releases: a back-label photo would confirm them and show the disgorgement date.",
+   "factors": [
+    [
+     "Climate",
+     "Mild continental, moderated by Lake Iseo to the north and by cool air from the Alps. Warmer than Champagne, so the fruit is riper and the acidity a little softer."
+    ],
+    [
+     "Soil",
+     "Glacial: the vines grow in moderately deep fluvio-glacial soil over gravel and sand, left by the glacier that carved Lake Iseo. It drains freely."
+    ],
+    [
+     "Grape",
+     "Chardonnay only, so this is a Blanc de Blancs in all but name: golden apple, citrus and white flowers. Many Franciacortas also include Pinot Nero or Pinot Bianco."
+    ],
+    [
+     "Winemaking",
+     "Traditional method. Hand-picked, softly pressed, fermented cool (15–16°C) and kept in steel with lees stirring. After bottling in late winter it spends at least 24 months on its lees, which adds bread and almond notes and a finer mousse."
+    ],
+    [
+     "Rules",
+     "DOCG since 1995. Minimum time on lees: 18 months for non-vintage, 24 for Satèn and Rosé, 30 for Millesimato, 60 for Riserva. Non-vintage Champagne needs 15 months in total, 12 of them on lees."
+    ]
+   ],
+   "sat": {
+    "app": "Pale lemon, fine bubbles",
+    "nose": {
+     "int": 3,
+     "dev": "Developing",
+     "prim": [
+      "golden apple",
+      "lemon",
+      "pear",
+      "elderflower"
+     ],
+     "sec": [
+      "bread dough",
+      "brioche"
+     ],
+     "ter": [
+      "almond"
+     ]
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 4,
+     "alc": 2,
+     "body": 3,
+     "fi": 3,
+     "mousse": "Creamy",
+     "fin": 3,
+     "chars": [
+      "golden apple",
+      "citrus",
+      "almond",
+      "bread dough"
+     ]
+    }
+   },
+   "concl": "<b>Good to very good.</b> Dry and fresh, with ripe apple and citrus, gentle lees character and a creamy mousse; rounder and softer than Champagne.",
+   "ready": "Drink now. Not intended for further ageing.",
+   "pair": [
+    "Parmigiano or Grana Padano",
+    "Fried calamari, shellfish pasta",
+    "Prosciutto, salty snacks"
+   ],
+   "say": "Made like Champagne, but from northern Italy: all Chardonnay, two years on the lees, golden apple and almond, and very dry."
+  },
+  {
+   "id": "bagnol",
+   "short": "Cassis",
+   "type": "white",
+   "price": 13,
+   "wine": "#EBDF9B",
+   "geo": {
+    "frame": "france",
+    "lat": 43.215,
+    "lon": 5.546,
+    "place": "Cassis",
+    "region": "Provence"
+   },
+   "name": "Domaine du Bagnol Cassis 2024",
+   "sub": "Cassis AOC · Provence, France",
+   "facts": [
+    [
+     "Grapes",
+     "~50% Marsanne, 35% Clairette, 15% Ugni Blanc"
+    ],
+    [
+     "Producer",
+     "Jean-Louis & Sébastien Genovesi · ~7 ha"
+    ],
+    [
+     "Winemaking",
+     "Cement vats at 18°C, no malolactic"
+    ],
+    [
+     "Farming",
+     "Organic · 12.5%"
+    ]
+   ],
+   "flag": "<b>Cassis the place, not cassis the blackcurrant.</b> This is a dry white from a fishing port just east of Marseille, and has nothing to do with crème de cassis. In a region known for rosé, Cassis is known for its whites. Bagnol sits under the Cap Canaille cliffs, about 200 metres from the sea; Jean-Louis Genovesi, born in Cassis, bought and revived the estate, and his son Sébastien makes the wine. <b>Bagnol also makes a rosé and Mitch's email gives no colour.</b> This card is for the white, because the shop's website lists the 2024 as a white. The website's producer field says Clos Sainte Magdeleine, a different Cassis estate: check that the bottle says Domaine du Bagnol.",
+   "factors": [
+    [
+     "Climate",
+     "Mediterranean: hot, dry summers and mild winters, cooled by sea breezes and the Mistral. 2024 was wetter than usual in Provence, with spring frost, hail and a crop about 12% below normal, but the whites are bright and fresh."
+    ],
+    [
+     "Soil",
+     "Clay and limestone on a gentle slope facing north-northwest, away from the strongest sun. That helps keep freshness in a hot place."
+    ],
+    [
+     "Grapes",
+     "Marsanne gives body, wax and almond; Clairette gives white flowers and fennel; Ugni Blanc (Trebbiano) adds acidity and lemon."
+    ],
+    [
+     "Winemaking",
+     "Hand-picked, destemmed and pressed, then about three weeks of fermentation in cement at 18°C. Malolactic is blocked to keep the acidity. Bottled between May and July after the harvest."
+    ],
+    [
+     "Rules",
+     "Cassis was one of France's first AOCs, in 1936. It covers white, rosé and red. Bandol, the home of Gros 'Noré, is the next appellation east along the coast."
+    ]
+   ],
+   "sat": {
+    "app": "Pale lemon",
+    "nose": {
+     "int": 3,
+     "dev": "Youthful",
+     "prim": [
+      "lemon",
+      "golden apple",
+      "apricot",
+      "honeysuckle",
+      "fennel",
+      "wet stone"
+     ],
+     "sec": [],
+     "ter": []
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 3,
+     "alc": 2,
+     "body": 3,
+     "fi": 3,
+     "fin": 3,
+     "chars": [
+      "lemon",
+      "apple",
+      "almond",
+      "beeswax",
+      "saline finish"
+     ]
+    }
+   },
+   "concl": "<b>Good to very good.</b> Textured but fresh: citrus, apple and honeysuckle with a waxy, almond-edged palate and a salty finish.",
+   "ready": "Drink now. Can hold 2–3 years.",
+   "pair": [
+    "Bouillabaisse, grilled fish",
+    "Shellfish, aioli",
+    "Roast chicken with herbs"
+   ],
+   "say": "A white from the Provençal coast, grown 200 metres from the sea: lemon, honeysuckle and almond with a salty finish. Made for seafood."
+  },
+  {
+   "id": "madson",
+   "short": "Chardonnay",
+   "type": "white",
+   "price": 14,
+   "wine": "#EADD98",
+   "geo": {
+    "frame": "california",
+    "lat": 37.15,
+    "lon": -122.05,
+    "place": "Santa Cruz Mtns",
+    "region": "Coastal California"
+   },
+   "name": "Madson Santa Cruz Mountains Chardonnay 'Le Soleil' 2025",
+   "sub": "Santa Cruz Mountains AVA · California, USA",
+   "facts": [
+    [
+     "Grape",
+     "100% Chardonnay"
+    ],
+    [
+     "Vineyards",
+     "Five sites, led by Mindego Ridge (35%) and Marine Terrace (32%)"
+    ],
+    [
+     "Ageing",
+     "9 months on lees after neutral-oak fermentation, then 2 in steel"
+    ],
+    [
+     "Farming",
+     "Organic · 12.8%"
+    ]
+   ],
+   "flag": "<b>California Chardonnay without the butter and vanilla.</b> Madson is a small Santa Cruz label set up in 2018 by winemaker Cole Thomas with vineyard managers Ken Swegles and Abbey Chrystal; the name is Cole's grandmother's maiden name. They pick early, by acidity more than sugar. 'Le Soleil' blends five organically farmed vineyards: Mindego Ridge, Marine Terrace, Soda Springs, Coyote Ranch and Ascona. Only 25 barrels were made. The blend, ageing and 12.8% come from a retailer's sheet for the 2025.",
+   "factors": [
+    [
+     "Climate",
+     "Cool and coastal: fog and wind from the Pacific and Monterey Bay slow the ripening. 2025 was a mild, late season in California; Madson's harvest was cold and wet, so the fruit was sorted with extra care. Expect high acidity and moderate alcohol."
+    ],
+    [
+     "Soil",
+     "Ancient marine sandstone and shale with little topsoil, which keeps yields low and flavours concentrated."
+    ],
+    [
+     "Grape",
+     "Chardonnay is neutral, so place and cellar work show. From a cool site picked early: lemon, green apple and white flowers rather than pineapple."
+    ],
+    [
+     "Winemaking",
+     "Gently crushed, one hour of skin contact, a very soft press, then natural fermentation in neutral oak barrels. Nine months on lees give texture; the used barrels add almost no oak flavour. Two months in steel before bottling."
+    ],
+    [
+     "Rules",
+     "The Santa Cruz Mountains AVA (1981) was among the first in the US defined by elevation. Ridge Monte Bello and Mount Eden are its famous neighbours."
+    ]
+   ],
+   "sat": {
+    "app": "Pale lemon",
+    "nose": {
+     "int": 3,
+     "dev": "Youthful",
+     "prim": [
+      "lemon peel",
+      "green apple",
+      "orange blossom",
+      "honeysuckle",
+      "flint"
+     ],
+     "sec": [
+      "light lees / bread dough"
+     ],
+     "ter": []
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 4,
+     "alc": 2,
+     "body": 3,
+     "fi": 3,
+     "fin": 4,
+     "chars": [
+      "lemon",
+      "green apple",
+      "white peach",
+      "stony, saline finish"
+     ]
+    }
+   },
+   "concl": "<b>Very good.</b> Fresh and precise, with citrus and blossom, gentle lees texture and a stony, saline finish; closer to Chablis than to classic buttery California.",
+   "ready": "Drink now. Can hold 3–5 years.",
+   "pair": [
+    "Dungeness crab, oysters",
+    "Roast chicken",
+    "Fried food, soft cheeses"
+   ],
+   "say": "California Chardonnay for people who think they don't like it: cool coastal vineyards, old barrels, lemon, blossom and a salty finish."
+  },
+  {
+   "id": "arnot",
+   "short": "Gamay",
+   "type": "red",
+   "price": 12,
+   "wine": "#9B2F45",
+   "geo": {
+    "frame": "california",
+    "lat": 38.74,
+    "lon": -120.68,
+    "place": "El Dorado",
+    "region": "Sierra Foothills"
+   },
+   "name": "Arnot-Roberts Gamay Noir El Dorado 2025",
+   "sub": "El Dorado AVA · Sierra Foothills, California, USA",
+   "facts": [
+    [
+     "Grape",
+     "100% Gamay"
+    ],
+    [
+     "Vineyards",
+     "Mainly Witters and Barsotti (2024 sources) · ~2,600–3,300 ft"
+    ],
+    [
+     "Winemaking",
+     "Whole cluster, partial carbonic · neutral oak"
+    ],
+    [
+     "ABV",
+     "13%"
+    ]
+   ],
+   "flag": "<b>Beaujolais' grape and Beaujolais' rock, in the Sierra Foothills.</b> Duncan Arnot Meyers and Nathan Lee Roberts are among the names behind California's move from very ripe reds to lighter, fresher ones. This Gamay grows on decomposed granite, as in the Beaujolais crus, but far higher up. <b>Mitch's email says \"El Dorado Hills\"</b>, which is a town; the wine is sold under the <b>El Dorado</b> AVA, so this card uses that. The 13% is from a 2025 listing. The vineyards and winemaking are from the 2024: the 2025 details weren't published where I looked.",
+   "factors": [
+    [
+     "Climate",
+     "Warm, sunny days, but the altitude brings cold nights that hold on to acidity. 2025 was a mild, slow season across California without major heat events, which suits a fresh, aromatic style."
+    ],
+    [
+     "Soil",
+     "Decomposed granite: poor and fast-draining. Granite is also the classic soil of the Beaujolais crus such as Moulin-à-Vent and Fleurie."
+    ],
+    [
+     "Grape",
+     "Gamay: thin skins, light colour, low to medium tannin, high acidity and lots of red fruit. It ripens early."
+    ],
+    [
+     "Winemaking",
+     "Whole clusters with partial carbonic maceration: fermentation starts inside unbroken berries, which gives juicy fruit, floral notes and soft tannins. Then basket-pressed and aged in foudre and neutral French oak."
+    ],
+    [
+     "Rules",
+     "El Dorado AVA (1983) lies inside the larger Sierra Foothills AVA, with vineyards from about 1,200 to 3,500 ft. Under US rules, a wine labelled Gamay must be at least 75% that grape."
+    ]
+   ],
+   "sat": {
+    "app": "Pale ruby",
+    "nose": {
+     "int": 4,
+     "dev": "Youthful",
+     "prim": [
+      "red plum",
+      "raspberry",
+      "red cherry",
+      "dried violets",
+      "white pepper",
+      "dried herbs"
+     ],
+     "sec": [],
+     "ter": []
+    },
+    "pal": {
+     "sweet": "Dry",
+     "acid": 4,
+     "tan": 2,
+     "alc": 2,
+     "body": 2,
+     "fi": 4,
+     "fin": 3,
+     "chars": [
+      "red plum",
+      "raspberry",
+      "pepper",
+      "brambly, herbal edge"
+     ]
+    }
+   },
+   "concl": "<b>Very good.</b> Bright, juicy and floral, with red plum and pepper, fresh acidity and light, fine tannins.",
+   "ready": "Drink now, slightly chilled. Can hold 2–4 years.",
+   "pair": [
+    "Roast chicken or turkey",
+    "Charcuterie, pâté",
+    "Burgers, mushroom dishes"
+   ],
+   "say": "California's take on cru Beaujolais: mountain-grown Gamay on granite, red plum, violets and pepper. Best with a light chill."
+  }
+ ],
+ "lineup": {
+  "sub": "A traditional-method Franciacorta for New Year's Eve, two coastal whites (Cassis and the Santa Cruz Mountains) and a mountain Gamay from California.",
+  "rows": [
+   [
+    "Pietraluce Franciacorta Brut NV",
+    "$15",
+    "12.5%",
+    "Medium(+)",
+    "Medium",
+    "Steel · 24+ mo. on lees",
+    "6–8°C / 43–46°F",
+    "Prosecco drinkers; Champagne fans watching the price"
+   ],
+   [
+    "Domaine du Bagnol Cassis 2024",
+    "$13",
+    "12.5%",
+    "Medium",
+    "Medium",
+    "Cement, no MLF",
+    "8–10°C / 46–50°F",
+    "Vermentino and white Rhône drinkers; seafood"
+   ],
+   [
+    "Madson Chardonnay 'Le Soleil' 2025",
+    "$14",
+    "12.8%",
+    "Medium(+)",
+    "Medium",
+    "Neutral oak, 9 mo. lees",
+    "10–12°C / 50–54°F",
+    "Chablis fans; 'no buttery Chardonnay' guests"
+   ],
+   [
+    "Arnot-Roberts Gamay El Dorado 2025",
+    "$12",
+    "13%",
+    "Medium(+)",
+    "Medium(−)",
+    "Whole cluster · neutral oak (2024 method)",
+    "12–14°C / 54–57°F",
+    "Beaujolais and Pinot Noir drinkers"
+   ]
+  ],
+  "blocks": [
+   {
+    "title": "Tasting order for a flight",
+    "items": [
+     "Franciacorta → Cassis → Chardonnay → Gamay.",
+     "Start with the bubbles: dry and fresh, they wake up the palate.",
+     "Cassis comes before the Chardonnay, whose lees and barrel work give it a longer, more layered finish.",
+     "Finish on the Gamay, lightly chilled: its tannins are soft, but they would still blur the whites."
+    ]
+   },
+   {
+    "title": "Across the library",
+    "items": [
+     "Franciacorta vs Veuve Fourny Champagne (Dec 21): same method and grape. Champagne is sharper and chalkier; Franciacorta is riper and rounder, and $6 less a glass.",
+     "Madson vs Savary Chablis (Dec 21): two cool-climate Chardonnays. Chablis is made in steel; Madson ferments in old barrels, which adds texture without oak flavour.",
+     "Arnot-Roberts vs Les Deux Flèches Moulin-à-Vent (Nov 9): the same grape in California and in its Beaujolais home.",
+     "Cassis vs Gros 'Noré Bandol rosé (Nov 9, Dec 14): neighbours on the Provence coast, one known for white, the other for rosé and Mourvèdre reds."
+    ]
+   }
+  ]
+ }
+}
